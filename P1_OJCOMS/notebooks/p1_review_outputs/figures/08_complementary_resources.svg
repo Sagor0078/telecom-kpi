@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="872.39952pt" height="476.39952pt" viewBox="0 0 872.39952 476.39952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-09-28T13:14:44.077801</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.6, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 476.39952 
+L 872.39952 476.39952 
+L 872.39952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 15.693595 229.499532 
+L 423.386165 229.499532 
+Q 429.756361 229.499532 429.756361 226.079539 
+L 429.756361 20.879971 
+Q 429.756361 17.459978 423.386165 17.459978 
+L 15.693595 17.459978 
+Q 9.323399 17.459978 9.323399 20.879971 
+L 9.323399 226.079539 
+Q 9.323399 229.499532 15.693595 229.499532 
+z
+" clip-path="url(#p0f77385703)" style="fill: #f0f4f7"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #147d92" x="36.927583" y="55.079899" transform="rotate(-0 36.927583 55.079899)">ColO-RAN · D02</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #233247" x="36.927583" y="93.839818" transform="rotate(-0 36.927583 93.839818)">Control-oriented evidence</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #233247" transform="translate(36.927583 145.518008)">Study resource allocation and the boundary between</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #233247" transform="translate(36.927583 161.178914)">trace evidence and autonomous operation.</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_3">
+    <path d="M 449.013355 229.499532 
+L 856.705925 229.499532 
+Q 863.076121 229.499532 863.076121 226.079539 
+L 863.076121 20.879971 
+Q 863.076121 17.459978 856.705925 17.459978 
+L 449.013355 17.459978 
+Q 442.643159 17.459978 442.643159 20.879971 
+L 442.643159 226.079539 
+Q 442.643159 229.499532 449.013355 229.499532 
+z
+" clip-path="url(#p04d71b1080)" style="fill: #f0f4f7"/>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #e58c45" x="470.247343" y="55.079899" transform="rotate(-0 470.247343 55.079899)">EXPLORA · D03</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #233247" x="470.247343" y="93.839818" transform="rotate(-0 470.247343 93.839818)">Explanation-oriented evidence</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #233247" transform="translate(470.247343 145.518008)">Connect explanations to decisions; distinguish KPI</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #233247" transform="translate(470.247343 161.178914)">outcomes from operator usefulness.</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_4">
+    <path d="M 15.693595 463.499532 
+L 423.386165 463.499532 
+Q 429.756361 463.499532 429.756361 460.079539 
+L 429.756361 254.879971 
+Q 429.756361 251.459978 423.386165 251.459978 
+L 15.693595 251.459978 
+Q 9.323399 251.459978 9.323399 254.879971 
+L 9.323399 460.079539 
+Q 9.323399 463.499532 15.693595 463.499532 
+z
+" clip-path="url(#p2b29d65fe8)" style="fill: #f0f4f7"/>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6558a5" x="36.927583" y="289.079899" transform="rotate(-0 36.927583 289.079899)">TelecomTS · D01</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #233247" x="36.927583" y="327.839818" transform="rotate(-0 36.927583 327.839818)">Diagnosis-oriented evidence</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #233247" transform="translate(36.927583 379.518008)">Separate physical and synthetic fault origins and</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #233247" transform="translate(36.927583 395.178914)">identify missing recovery outcomes.</text>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_5">
+    <path d="M 449.013355 463.499532 
+L 856.705925 463.499532 
+Q 863.076121 463.499532 863.076121 460.079539 
+L 863.076121 254.879971 
+Q 863.076121 251.459978 856.705925 251.459978 
+L 449.013355 251.459978 
+Q 442.643159 251.459978 442.643159 254.879971 
+L 442.643159 460.079539 
+Q 442.643159 463.499532 449.013355 463.499532 
+z
+" clip-path="url(#p7afd4a27ba)" style="fill: #f0f4f7"/>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #27876a" x="470.247343" y="289.079899" transform="rotate(-0 470.247343 289.079899)">RouteNet-Fermi · D04</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #233247" x="470.247343" y="327.839818" transform="rotate(-0 470.247343 327.839818)">Generalization-oriented evidence</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #233247" transform="translate(470.247343 379.518008)">Examine topology and traffic transfer while</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #233247" transform="translate(470.247343 395.178914)">separating prediction from action safety.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p0f77385703">
+   <rect x="7.2" y="7.2" width="424.67976" height="227.99952"/>
+  </clipPath>
+  <clipPath id="p04d71b1080">
+   <rect x="440.51976" y="7.2" width="424.67976" height="227.99952"/>
+  </clipPath>
+  <clipPath id="p2b29d65fe8">
+   <rect x="7.2" y="241.2" width="424.67976" height="227.99952"/>
+  </clipPath>
+  <clipPath id="p7afd4a27ba">
+   <rect x="440.51976" y="241.2" width="424.67976" height="227.99952"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,13 @@
+{
+  "notebook_role": "Review-paper companion; no model training or new benchmark",
+  "snapshot_cutoff": "2026-09-27",
+  "included_studies": 12,
+  "resource_entries": 13,
+  "curated_records": 24,
+  "figures": 8,
+  "source_sha256": "c9efd3253bc3013308b558bb6c39b0d96151b1c25af2e7f605033ac29291db82",
+  "python": "3.13.5",
+  "pandas": "2.3.2",
+  "numpy": "2.3.3",
+  "interpretation": "Targeted initial corpus; not a completed comprehensive or systematic review"
+}

@@ -1,0 +1,19 @@
+{
+  "checked_on": "2026-09-27",
+  "primary_studies": 12,
+  "dataset_resources": 13,
+  "other_decisions": {
+    "background_survey": 4,
+    "dataset_provenance": 3,
+    "pending_primary_verification": 1,
+    "pending_fulltext": 1,
+    "pending_date_verification": 1,
+    "exclude_scope": 2
+  },
+  "public_pdfs": 13,
+  "bidirectional_paper_dataset_links": "pass",
+  "unique_ids": "pass",
+  "bibtex_keys": "pass",
+  "pdf_signatures_sizes_sha256": "pass",
+  "limits": "Structural checks only; not independent review or experiment reproduction"
+}

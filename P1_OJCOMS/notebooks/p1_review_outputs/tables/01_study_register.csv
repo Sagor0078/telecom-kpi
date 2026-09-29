@@ -1,0 +1,13 @@
+id,title,year,publication_status,canonical_url
+P01,TelecomTS: A Multi-Modal Observability Dataset for Time Series and Language Analysis,2025,Preprint version examined; peer-reviewed publication not verified,https://arxiv.org/abs/2510.06063
+P02,EXPLORA: AI/ML EXPLainability for the Open RAN,2023,"Published, Proceedings of the ACM on Networking / CoNEXT 2023",https://doi.org/10.1145/3629141
+P03,ColO-RAN: Developing Machine Learning-based xApps for Open RAN Closed-loop Control on Programmable Experimental Platforms,2022,IEEE Transactions on Mobile Computing; 2022 online citation verified via project page,https://arxiv.org/abs/2112.09559
+P04,RouteNet-Fermi: Network Modeling with Graph Neural Networks,2023,"Published, IEEE/ACM Transactions on Networking",https://doi.org/10.1109/TNET.2023.3269983
+P05,SafeSlice: Enabling SLA-Compliant O-RAN Slicing via Safe Deep Reinforcement Learning,2025,ICMLCN 2025 acceptance stated on author arXiv record,https://arxiv.org/abs/2503.12753
+P06,OnSlicing: Online End-to-End Network Slicing with Reinforcement Learning,2021,"Published, ACM CoNEXT 2021",https://doi.org/10.1145/3485983.3494850
+P07,DeepCog: Optimizing Resource Provisioning in Network Slicing With AI-Based Capacity Forecasting,2020,"Published, IEEE Journal on Selected Areas in Communications",https://doi.org/10.1109/JSAC.2019.2959245
+P08,Federated Learning for 5G Base Station Traffic Forecasting,2023,"Published, Computer Networks",https://doi.org/10.1016/j.comnet.2023.109950
+P09,Tubo: A Tailored ML Framework for Reliable Network Traffic Forecasting,2026,Preprint examined; author notes shorter ICDCS 2025 version,https://arxiv.org/abs/2602.11759
+P10,Physically Constrained Federated Additive Models for O-RAN SLA-Risk Prediction,2026,Preprint; peer review not verified,https://arxiv.org/abs/2607.21665
+P11,Z2-ACT: End-to-End Verifiable Agentic Intent Control for Open 6G RAN,2026,Preprint; peer review not verified,https://arxiv.org/abs/2608.21049
+P12,5G-NIDD: A Comprehensive Network Intrusion Detection Dataset Generated over 5G Wireless Network,2022,Author manuscript examined; related 2025 descriptor tracked separately as S03,https://arxiv.org/abs/2212.01298

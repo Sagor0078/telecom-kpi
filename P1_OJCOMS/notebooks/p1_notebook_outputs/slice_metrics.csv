@@ -1,0 +1,49 @@
+model,split,slice,MAE
+Ridge,test,0,0.06831204891204834
+Ridge,test,1,0.013187376782298088
+Ridge,test,2,0.014718769118189812
+Ridge,scheduler_shift,0,0.07172591239213943
+Ridge,scheduler_shift,1,0.01308464165776968
+Ridge,scheduler_shift,2,0.013438665308058262
+Random forest,test,0,0.11424746598826359
+Random forest,test,1,0.007286620212800127
+Random forest,test,2,0.010091001410192877
+Random forest,scheduler_shift,0,0.11129637597001356
+Random forest,scheduler_shift,1,0.006839584561458473
+Random forest,scheduler_shift,2,0.009302739020270172
+Gradient boosting,test,0,0.12245801737890921
+Gradient boosting,test,1,0.00793832753208803
+Gradient boosting,test,2,0.010400386138366245
+Gradient boosting,scheduler_shift,0,0.09372283261090483
+Gradient boosting,scheduler_shift,1,0.0075828827902997345
+Gradient boosting,scheduler_shift,2,0.010092489779402497
+MLP,test,0,0.09491249173879623
+MLP,test,1,0.011448637582361698
+MLP,test,2,0.016949687153100967
+MLP,scheduler_shift,0,0.09644393622875214
+MLP,scheduler_shift,1,0.00967769231647253
+MLP,scheduler_shift,2,0.018833797425031662
+GRU,test,0,0.10892058908939362
+GRU,test,1,0.01699255220592022
+GRU,test,2,0.017974819988012314
+GRU,scheduler_shift,0,0.08775697648525238
+GRU,scheduler_shift,1,0.013946360908448696
+GRU,scheduler_shift,2,0.017674895003437996
+Temporal GCN,test,0,0.12087331712245941
+Temporal GCN,test,1,0.013334260322153568
+Temporal GCN,test,2,0.02472599223256111
+Temporal GCN,scheduler_shift,0,0.11453559994697571
+Temporal GCN,scheduler_shift,1,0.011781381443142891
+Temporal GCN,scheduler_shift,2,0.027657609432935715
+Transformer,test,0,0.1357092410326004
+Transformer,test,1,0.031144442036747932
+Transformer,test,2,0.04896402359008789
+Transformer,scheduler_shift,0,0.17779143154621124
+Transformer,scheduler_shift,1,0.029078220948576927
+Transformer,scheduler_shift,2,0.053325679153203964
+Persistence,test,0,0.0694783553481102
+Persistence,test,1,0.009862099774181843
+Persistence,test,2,0.013772817328572273
+Persistence,scheduler_shift,0,0.06443406641483307
+Persistence,scheduler_shift,1,0.009120476432144642
+Persistence,scheduler_shift,2,0.01306089200079441

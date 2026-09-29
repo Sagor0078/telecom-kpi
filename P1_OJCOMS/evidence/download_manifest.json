@@ -1,0 +1,132 @@
+[
+  {
+    "id": "P01",
+    "requested_url": "https://arxiv.org/pdf/2510.06063v1",
+    "checked_on": "2026-09-27",
+    "resolved_url": "https://arxiv.org/pdf/2510.06063v1",
+    "status": "downloaded",
+    "file": "papers/P01.pdf",
+    "bytes": 5325465,
+    "sha256": "bc567e5d246c34a467c47bd41c56c7b9dfa382af685f9b9dd77e884727ccaab4"
+  },
+  {
+    "id": "P02",
+    "requested_url": "https://arxiv.org/pdf/2310.13667",
+    "checked_on": "2026-09-27",
+    "resolved_url": "https://arxiv.org/pdf/2310.13667",
+    "status": "downloaded",
+    "file": "papers/P02.pdf",
+    "bytes": 1615585,
+    "sha256": "44522ae29f07358f957ddeb8e37d2f87cc5d8e4db89deee2d4d568a6999ede88"
+  },
+  {
+    "id": "P03",
+    "requested_url": "https://arxiv.org/pdf/2112.09559v2",
+    "checked_on": "2026-09-27",
+    "resolved_url": "https://arxiv.org/pdf/2112.09559v2",
+    "status": "downloaded",
+    "file": "papers/P03.pdf",
+    "bytes": 6217680,
+    "sha256": "bfb178eed549c2061a6118f846fe80a499500eb10615bebd38f11c8fa3e01f91"
+  },
+  {
+    "id": "P04",
+    "requested_url": "https://arxiv.org/pdf/2212.12070v3",
+    "checked_on": "2026-09-27",
+    "resolved_url": "https://arxiv.org/pdf/2212.12070v3",
+    "status": "downloaded",
+    "file": "papers/P04.pdf",
+    "bytes": 930468,
+    "sha256": "b559b2174b7bb6d22f4bcfb1a5eef0149e337760191964cfe967a700728be22d"
+  },
+  {
+    "id": "P05",
+    "requested_url": "https://arxiv.org/pdf/2503.12753v1",
+    "checked_on": "2026-09-27",
+    "resolved_url": "https://arxiv.org/pdf/2503.12753v1",
+    "status": "downloaded",
+    "file": "papers/P05.pdf",
+    "bytes": 5619601,
+    "sha256": "d675d4a91d9401d2ed942070306dbc891e7f8e7c5b8718c68e8ee2fc06424a74"
+  },
+  {
+    "id": "P06",
+    "requested_url": "https://arxiv.org/pdf/2111.01616v1",
+    "checked_on": "2026-09-27",
+    "resolved_url": "https://arxiv.org/pdf/2111.01616v1",
+    "status": "downloaded",
+    "file": "papers/P06.pdf",
+    "bytes": 1973070,
+    "sha256": "86c8dabe009e002b763bc08b0c7a7210aaa412854b6984fe848f9223eb4782a7"
+  },
+  {
+    "id": "P07",
+    "requested_url": "https://dspace.networks.imdea.org/bitstream/handle/20.500.12761/770/bega_jsac19.pdf?isAllowed=y&sequence=1",
+    "checked_on": "2026-09-27",
+    "resolved_url": "https://dspace.networks.imdea.org/bitstream/handle/20.500.12761/770/bega_jsac19.pdf?isAllowed=y&sequence=1",
+    "status": "downloaded",
+    "file": "papers/P07.pdf",
+    "bytes": 9797527,
+    "sha256": "e9aa96c24631f7532e3b5b5a6824f1a2c706c1f19ae897f4c00d3139169ef8e9"
+  },
+  {
+    "id": "P08",
+    "requested_url": "https://arxiv.org/pdf/2211.15220",
+    "checked_on": "2026-09-27",
+    "resolved_url": "https://arxiv.org/pdf/2211.15220",
+    "status": "downloaded",
+    "file": "papers/P08.pdf",
+    "bytes": 2401696,
+    "sha256": "70e363cdaf474a763226271766b2538484556bf5f758e36be52653d057978858"
+  },
+  {
+    "id": "P09",
+    "requested_url": "https://arxiv.org/pdf/2602.11759v1",
+    "checked_on": "2026-09-27",
+    "resolved_url": "https://arxiv.org/pdf/2602.11759v1",
+    "status": "downloaded",
+    "file": "papers/P09.pdf",
+    "bytes": 504267,
+    "sha256": "893a113b506c4bbafe7b4dbebcb3011354772381418651466e4ea25f3b0db34a"
+  },
+  {
+    "id": "P10",
+    "requested_url": "https://arxiv.org/pdf/2607.21665v1",
+    "checked_on": "2026-09-27",
+    "resolved_url": "https://arxiv.org/pdf/2607.21665v1",
+    "status": "downloaded",
+    "file": "papers/P10.pdf",
+    "bytes": 267410,
+    "sha256": "f111d3b1a89eabcea773b943186a707a33fe291118633dc351caa629c75d15fe"
+  },
+  {
+    "id": "P11",
+    "requested_url": "https://arxiv.org/pdf/2608.21049v1",
+    "checked_on": "2026-09-27",
+    "resolved_url": "https://arxiv.org/pdf/2608.21049v1",
+    "status": "downloaded",
+    "file": "papers/P11.pdf",
+    "bytes": 3250269,
+    "sha256": "467f66722713983f48ba270ab177ddb25c850522779ddea578ac71046985b07a"
+  },
+  {
+    "id": "P12",
+    "requested_url": "https://arxiv.org/pdf/2212.01298",
+    "checked_on": "2026-09-27",
+    "resolved_url": "https://arxiv.org/pdf/2212.01298",
+    "status": "downloaded",
+    "file": "papers/P12.pdf",
+    "bytes": 3161711,
+    "sha256": "16677dd965fa1fefbb565a45ab852e51c6c663495de89e7af5588219f3a8e8d1"
+  },
+  {
+    "id": "S01",
+    "requested_url": "https://arxiv.org/pdf/2109.10114",
+    "checked_on": "2026-09-27",
+    "resolved_url": "https://arxiv.org/pdf/2109.10114",
+    "status": "downloaded",
+    "file": "papers/S01.pdf",
+    "bytes": 615773,
+    "sha256": "a78c44b5db2798a2d6d82ead0c231796b25b7a64b768fbb8c57ea86317af263e"
+  }
+]

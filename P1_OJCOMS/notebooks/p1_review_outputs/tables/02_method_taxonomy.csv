@@ -1,0 +1,9 @@
+Family,Illustrative techniques,Management role,Current extraction status,Evaluation questions
+Traditional ML,"Trees, ensembles, linear models, SVMs","Tabular KPIs, anomaly/security classification",P12: supervised ML baselines; exact algorithm list not extracted,"Leakage, calibration, feature sensitivity, external validation"
+Deep learning,"MLP, CNN, RNN, LSTM, GRU","Forecasting, diagnosis, representation learning",P07/P08/P10: neural methods documented; not all listed architectures,"Temporal shift, seeds, tuning budget, operational cost"
+Graph neural networks,Message passing over network entities,Topology-aware performance modeling,P04: GNN explicitly documented,"Held-out topology/load, graph construction, transfer"
+Transformer-based models,Attention with position/context modeling,"Telemetry sequence modeling, language-based management",Architecture-level extraction pending for P01/P11,"Context leakage, factual grounding, robustness, inference cost"
+Reinforcement learning,DRL and constrained/safe RL,"Slicing, scheduling, orchestration",P02/P03/P05/P06 documented,"SLA violations, fallback, reward design, closed-loop outcomes"
+Federated learning,Distributed optimization / model aggregation,Multi-site analytics and prediction,P08/P10 documented; overlaps neural methods,"Non-IID shift, communication cost; privacy needs separate evidence"
+Fuzzy systems,Rules and fuzzy inference,"Diagnosis, self-healing and interpretable control",Q01 genetic-fuzzy candidate pending; not in included-study counts,"Rule validity, stability, explanation usefulness"
+Evolutionary / swarm / hybrid CI,"Genetic algorithms, PSO, hybrid optimizers",Resource allocation and policy/rule search,Systematic coverage not yet established,"Feasibility, convergence variability, compute and constraints"

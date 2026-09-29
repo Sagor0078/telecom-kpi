@@ -1,0 +1,9 @@
+Priority,Basis in current extraction,Linked records,Next review / research step
+Independent generalization,D02 reuse; D03 shared ecosystem,P02/P03/P10/P11,Expand independent sites/operators; record shared samples and configurations
+From detection to recovery,Diagnostic/security data do not provide verified recovery trajectories,P01/P12,Collect or locate linked incident–action–outcome evidence
+Operational action safety,Simulation/testbed evidence and inaccessible transition logs,P05/P06,"Extract constraints, fallback, intervention protocols and public log availability"
+Trustworthy uncertainty,Calibration and granularity questions remain unresolved,P09,"Verify exact splits, calibration data and downstream decision costs"
+Useful explanations,KPI gains differ from operator comprehension,P02/P10,"Seek human-task, fidelity and stability evidence"
+Privacy and fairness,No systematic dimension-level assessment in this extraction,P08/P10; corpus limitation,Expand explicit threat-model and group-service evidence; do not infer absence
+Broader computational intelligence,Neural-heavy corpus; genetic-fuzzy candidate pending,Q01; corpus limitation,Search fuzzy/evolutionary/swarm/hybrid studies and energy/core/transport management
+Agentic execution boundaries,Replay and separate LLM paths need disaggregation,P11,"Separate intent interpretation, verification, executed action and environment response"

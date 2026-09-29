@@ -1,0 +1,14 @@
+id,provenance_group,access_group,access_evidence,license_evidence,checked_on
+D01,Mixed lab + synthetic,Public page/repository inspected,Dataset card and viewer verified; bytes not downloaded,MIT declared on dataset card,2026-09-27
+D02,Emulation / testbed,Public page/repository inspected,Public repository and experiment folders verified; bytes not downloaded,GPL-3.0 at repository level; inspect file-specific terms before reuse,2026-09-27
+D03,Emulation / testbed,Public page/repository inspected,Author repository data directory verified; scripts not run,GPL-3.0 declared on repository,2026-09-27
+D04,Simulation + physical/trace evaluation,Public page/repository inspected,Official experiment/download instructions verified; archives not fetched,Code license present; separate dataset terms not verified,2026-09-27
+D05,Measured workload input,Endpoint/version unresolved,Original release URL traced through S01 reference 16; endpoint not verified,Not verified for dataset; paper license does not establish data license,2026-09-27
+D06,Emulation / testbed,Release not located,Experiment described; standalone transition-log release not located,Not verified,2026-09-27
+D07,Measured workload input,Public page/repository inspected,Provider catalogue verified; original archive endpoint not tested,ODbL 1.0 listed by provider,2026-09-27
+D08,Operational / field measurements,Release not located,Paper describes data; public release not located,Not verified; no open-data claim,2026-09-27
+D09,Operational / field measurements,Public page/repository inspected,Author repository dataset directory verified; bytes not downloaded,No explicit license verified in reviewed pages,2026-09-27
+D10,Historical demand matrices,Public page/repository inspected,Original-host index verified; exact P09 preprocessing not verified,Not verified,2026-09-27
+D11,Historical demand matrices,Endpoint/version unresolved,Repository route identified; HTTPS retrieval failed; exact P09 archive unresolved,Not verified,2026-09-27
+D12,Historical demand matrices,Endpoint/version unresolved,Usage verified in paper; exact download/version unresolved,Not verified,2026-09-27
+D13,Test-network attack measurements,Public page/repository inspected,Author repository verified; public DOI endpoint failed in browser,Dataset license not independently verified,2026-09-27

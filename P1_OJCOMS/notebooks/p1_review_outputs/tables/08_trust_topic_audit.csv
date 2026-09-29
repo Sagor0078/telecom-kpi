@@ -1,0 +1,27 @@
+id,topic_original,topic,evidence_locator,fulltext_url
+P01,Reliability,reliability,Sections 3.1–3.4 and 4.1–4.3,https://arxiv.org/html/2510.06063v1
+P01,diagnostic explanation,diagnostic explanation,Sections 3.1–3.4 and 4.1–4.3,https://arxiv.org/html/2510.06063v1
+P02,Explainability,explainability,Sections 4–6; author artifact README,https://par.nsf.gov/servlets/purl/10546212
+P02,action steering,action steering,Sections 4–6; author artifact README,https://par.nsf.gov/servlets/purl/10546212
+P03,Reproducibility,reproducibility,Experimental evaluation; dataset README,https://arxiv.org/pdf/2112.09559v2
+P03,deployment realism,deployment realism,Experimental evaluation; dataset README,https://arxiv.org/pdf/2112.09559v2
+P04,Generalization,generalization,Evaluation sections; official experiment directories,https://arxiv.org/pdf/2212.12070v3
+P04,simulation-to-reality transfer,simulation-to-reality transfer,Evaluation sections; official experiment directories,https://arxiv.org/pdf/2212.12070v3
+P05,Safety,safety,Sections III-C and IV-A; Table I; reference 12,https://arxiv.org/html/2503.12753v1
+P05,constraint robustness,constraint robustness,Sections III-C and IV-A; Table I; reference 12,https://arxiv.org/html/2503.12753v1
+P06,Safety,safety,"Sections 6, 7.1 and 9",https://arxiv.org/pdf/2111.01616v1
+P06,fallback control,fallback control,"Sections 6, 7.1 and 9",https://arxiv.org/pdf/2111.01616v1
+P07,Service violations,service violations,"Section V, data description and evaluation split",https://dspace.networks.imdea.org/bitstream/handle/20.500.12761/770/bega_jsac19.pdf?isAllowed=y&sequence=1
+P07,operational cost,operational cost,"Section V, data description and evaluation split",https://dspace.networks.imdea.org/bitstream/handle/20.500.12761/770/bega_jsac19.pdf?isAllowed=y&sequence=1
+P08,Data locality,data locality,Sections 3.2.1 and 4.1; author repository,https://arxiv.org/pdf/2211.15220
+P08,non-IID learning,non-iid learning,Sections 3.2.1 and 4.1; author repository,https://arxiv.org/pdf/2211.15220
+P08,efficiency,efficiency,Sections 3.2.1 and 4.1; author repository,https://arxiv.org/pdf/2211.15220
+P09,Uncertainty,uncertainty,"Sections III-A, IV-D and V-A",https://arxiv.org/html/2602.11759v1
+P09,burst robustness,burst robustness,"Sections III-A, IV-D and V-A",https://arxiv.org/html/2602.11759v1
+P10,Interpretability,interpretability,Sections II-F and III-A–III-C,https://arxiv.org/html/2607.21665v1
+P10,physical consistency,physical consistency,Sections II-F and III-A–III-C,https://arxiv.org/html/2607.21665v1
+P11,Auditability,auditability,"Section V, especially V-D",https://arxiv.org/html/2608.21049v1
+P11,safety,safety,"Section V, especially V-D",https://arxiv.org/html/2608.21049v1
+P11,adversarial intents,adversarial intents,"Section V, especially V-D",https://arxiv.org/html/2608.21049v1
+P12,Security detection,security detection,Dataset creation and evaluation sections; author release repository,https://arxiv.org/pdf/2212.01298
+P12,reproducibility,reproducibility,Dataset creation and evaluation sections; author release repository,https://arxiv.org/pdf/2212.01298

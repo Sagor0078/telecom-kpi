@@ -1,0 +1,34 @@
+[
+  {
+    "figure": "01_corpus_profile",
+    "caption": "Figure 1. Composition of the targeted corpus. The ledger is not a PRISMA flow; the year distribution is not a publication-growth estimate. Status labels inherit the checked source records."
+  },
+  {
+    "figure": "02_method_evidence",
+    "caption": "Figure 2. Overlapping reviewer tags grounded in the method fields and exported audit table. Grey is not proof that a family is absent. EXPLORA attributed-graph explanations are not tagged as a GNN; transformer architectures remain unverified."
+  },
+  {
+    "figure": "03_dataset_reuse",
+    "caption": "Figure 3. Resource links explicitly recorded in the evidence snapshot. D02 is reused by P03/P10/P11; D03 shares Colosseum infrastructure. Separate study IDs and resource IDs do not establish statistical independence."
+  },
+  {
+    "figure": "04_provenance_access",
+    "caption": "Figure 4. Reviewer-coded provenance and historical access status. A public page does not imply a tested download or verified license. The later local D02 sample acquisition is excluded from these snapshot counts."
+  },
+  {
+    "figure": "05_evaluation_settings",
+    "caption": "Figure 5. Overlapping evaluation components, not a maturity score. Field-trace input does not establish operational deployment of the method. Grey means no positive tag in the present extraction. P06 field input refers to its transformed operator workload."
+  },
+  {
+    "figure": "06_trust_topics",
+    "caption": "Figure 6. Topic phrases from the extraction, normalized for capitalization only, with multiple phrases per study. Different concepts remain separate; original wording is retained in the audit. A topic count is not evidence of a guarantee; unlisted topics were not systematically assessed for absence."
+  },
+  {
+    "figure": "07_review_framework",
+    "caption": "Figure 7. Author-proposed synthesis framework. It organizes the review questions and evidence requirements; it is not a deployed or experimentally validated architecture."
+  },
+  {
+    "figure": "08_complementary_resources",
+    "caption": "Figure 8. Four complementary resource roles for organizing the review. This is an author interpretation grounded in the catalogue, not a dataset-quality ranking. D02/D03 are not independent infrastructures."
+  }
+]

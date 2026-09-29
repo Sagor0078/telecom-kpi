@@ -1,0 +1,42 @@
+[
+  {
+    "file": "01_review_coverage",
+    "caption": "Selected-corpus description, not field-wide prevalence. EXPLORA graph explanations are not coded as a GNN. Language-model metadata do not verify every model architecture. Shared resources do not create independent validation."
+  },
+  {
+    "file": "02_telemetry_eda",
+    "caption": "EDA of all selected observations. Scheduler distributions have different repetition counts and are descriptive, not causal policy comparisons. Correlations do not establish causes. Zero values are retained."
+  },
+  {
+    "file": "03_time_series",
+    "caption": "One-second average throughput, one selected trace per slice. All panels use training data from the same scheduler/configuration/repetition; vertical scales differ to expose within-slice behavior."
+  },
+  {
+    "file": "04_split_audit",
+    "caption": "All UE files from a selected run stay in one split. Window overlap within a run is expected; uncertainty estimates therefore resample runs, not individual windows."
+  },
+  {
+    "file": "05_model_comparison",
+    "caption": "Measured forecasting results on the same windows. Bars average three neural seeds; error bars are seed standard deviations. Classical models and persistence have one result. The graph is temporal, not a physical topology."
+  },
+  {
+    "file": "06_slice_errors",
+    "caption": "Errors by slice for the fixed representative seed. Differences reflect traffic scale and task difficulty as well as model error; they are not by themselves a fairness assessment."
+  },
+  {
+    "file": "07_interval_diagnostics",
+    "caption": "Nominal target: 90%, shown as a dashed line. Coverage is measured, not guaranteed. Broad intervals may cover well but be operationally unhelpful; dependent rows and reused validation limit interpretation."
+  },
+  {
+    "file": "08_forecast_example",
+    "caption": "Validation-selected method: Persistence. The displayed series is chosen lexicographically, not by performance. Residual histogram uses all test windows; interval limitations apply."
+  },
+  {
+    "file": "09_explanations_learning",
+    "caption": "Permutation sensitivity is a model diagnostic, not a causal fault explanation. Learning curves show seed 17; checkpoints use validation MSE, with a fixed 12-epoch budget for all neural models."
+  },
+  {
+    "file": "10_management_framework",
+    "caption": "Author-designed review framework. Colored observation/prediction stages indicate this notebook\u2019s empirical scope; downstream control stages require additional evidence."
+  }
+]

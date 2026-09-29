@@ -1,0 +1,649 @@
+{
+  "review_title": "Trustworthy Computational Intelligence for Autonomous Telecom Network Management: A Comprehensive Review",
+  "checked_on": "2026-09-27",
+  "status": "Targeted initial evidence collection; not an exhaustive systematic review",
+  "primary_studies": [
+    {
+      "id": "P01",
+      "title": "TelecomTS: A Multi-Modal Observability Dataset for Time Series and Language Analysis",
+      "year": 2025,
+      "authors_bibtex": "Austin Feng and Andreas Varvarigos and Ioannis Panitsas and Daniela Fernandez and Jinbiao Wei and Yuwei Guo and Jialin Chen and Ali Maatouk and Leandros Tassiulas and Rex Ying",
+      "arxiv_version": "2510.06063v1",
+      "doi": null,
+      "publication_status": "Preprint version examined; peer-reviewed publication not verified",
+      "task": "Fault detection and diagnosis",
+      "method": "Time-series models and language models",
+      "trust_focus": "Reliability; diagnostic explanation",
+      "evaluation_setting": "Offline evaluation of lab telemetry plus synthetic faults",
+      "dataset_ids": [
+        "D01"
+      ],
+      "inclusion_reason": "Dataset paper with direct telecom diagnosis benchmarks.",
+      "evidence_locator": "Sections 3.1–3.4 and 4.1–4.3",
+      "reviewer_caution": "Anomaly-class prediction is evaluated; this is not interventional causal identification.",
+      "fulltext_url": "https://arxiv.org/html/2510.06063v1",
+      "decision": "include_primary",
+      "screening_depth": "abstract and targeted full-text methods/evaluation sections",
+      "checked_on": "2026-09-27",
+      "canonical_url": "https://arxiv.org/abs/2510.06063"
+    },
+    {
+      "id": "P02",
+      "title": "EXPLORA: AI/ML EXPLainability for the Open RAN",
+      "year": 2023,
+      "authors_bibtex": "Claudio Fiandrino and Leonardo Bonati and Salvatore D'Oro and Michele Polese and Tommaso Melodia and Joerg Widmer",
+      "arxiv_version": "2310.13667",
+      "doi": "10.1145/3629141",
+      "publication_status": "Published, Proceedings of the ACM on Networking / CoNEXT 2023",
+      "task": "RAN slicing and scheduling",
+      "method": "DRL with attributed-graph explanations",
+      "trust_focus": "Explainability; action steering",
+      "evaluation_setting": "Hardware-in-the-loop emulation",
+      "dataset_ids": [
+        "D03"
+      ],
+      "inclusion_reason": "Explicit explanations connected to management actions.",
+      "evidence_locator": "Sections 4–6; author artifact README",
+      "reviewer_caution": "KPI improvement does not by itself validate operator comprehension.",
+      "fulltext_url": "https://par.nsf.gov/servlets/purl/10546212",
+      "decision": "include_primary",
+      "screening_depth": "abstract and targeted full-text methods/evaluation sections",
+      "checked_on": "2026-09-27",
+      "canonical_url": "https://doi.org/10.1145/3629141"
+    },
+    {
+      "id": "P03",
+      "title": "ColO-RAN: Developing Machine Learning-based xApps for Open RAN Closed-loop Control on Programmable Experimental Platforms",
+      "year": 2022,
+      "authors_bibtex": "Michele Polese and Leonardo Bonati and Salvatore D'Oro and Stefano Basagni and Tommaso Melodia",
+      "arxiv_version": "2112.09559v2",
+      "doi": null,
+      "publication_status": "IEEE Transactions on Mobile Computing; 2022 online citation verified via project page",
+      "task": "RAN slicing and scheduling",
+      "method": "DRL xApps",
+      "trust_focus": "Reproducibility; deployment realism",
+      "evaluation_setting": "Colosseum emulation and Arena testbed",
+      "dataset_ids": [
+        "D02"
+      ],
+      "inclusion_reason": "Management-control study and source of reusable measurements.",
+      "evidence_locator": "Experimental evaluation; dataset README",
+      "reviewer_caution": "Public static-scenario traces cover less than the complete platform capability.",
+      "fulltext_url": "https://arxiv.org/pdf/2112.09559v2",
+      "decision": "include_primary",
+      "screening_depth": "abstract and targeted full-text methods/evaluation sections",
+      "checked_on": "2026-09-27",
+      "canonical_url": "https://arxiv.org/abs/2112.09559"
+    },
+    {
+      "id": "P04",
+      "title": "RouteNet-Fermi: Network Modeling with Graph Neural Networks",
+      "year": 2023,
+      "authors_bibtex": "Miquel Ferriol-Galmés and Jordi Paillisse and José Suárez-Varela and Krzysztof Rusek and Shihan Xiao and Xiang Shi and Xiangle Cheng and Pere Barlet-Ros and Albert Cabellos-Aparicio",
+      "arxiv_version": "2212.12070v3",
+      "doi": "10.1109/TNET.2023.3269983",
+      "publication_status": "Published, IEEE/ACM Transactions on Networking",
+      "task": "Network planning and performance modeling",
+      "method": "Graph neural network",
+      "trust_focus": "Generalization; simulation-to-reality transfer",
+      "evaluation_setting": "Simulation with physical-testbed and real-trace evaluations",
+      "dataset_ids": [
+        "D04"
+      ],
+      "inclusion_reason": "Management-enabling model with explicit generalization experiments.",
+      "evidence_locator": "Evaluation sections; official experiment directories",
+      "reviewer_caution": "Prediction accuracy is not evidence of safe action execution.",
+      "fulltext_url": "https://arxiv.org/pdf/2212.12070v3",
+      "decision": "include_primary",
+      "screening_depth": "abstract and targeted full-text methods/evaluation sections",
+      "checked_on": "2026-09-27",
+      "canonical_url": "https://doi.org/10.1109/TNET.2023.3269983"
+    },
+    {
+      "id": "P05",
+      "title": "SafeSlice: Enabling SLA-Compliant O-RAN Slicing via Safe Deep Reinforcement Learning",
+      "year": 2025,
+      "authors_bibtex": "Ahmad M. Nagib and Hatem Abou-Zeid and Hossam S. Hassanein",
+      "arxiv_version": "2503.12753v1",
+      "doi": null,
+      "publication_status": "ICMLCN 2025 acceptance stated on author arXiv record",
+      "task": "RAN resource allocation",
+      "method": "Safe DRL and learned cost model",
+      "trust_focus": "Safety; constraint robustness",
+      "evaluation_setting": "Simulation driven partly by measured VR traffic",
+      "dataset_ids": [
+        "D05"
+      ],
+      "inclusion_reason": "Explicit state-wise and trajectory-wise SLA constraints.",
+      "evidence_locator": "Sections III-C and IV-A; Table I; reference 12",
+      "reviewer_caution": "Learned safety estimates require validation under shift; no universal guarantee inferred.",
+      "fulltext_url": "https://arxiv.org/html/2503.12753v1",
+      "decision": "include_primary",
+      "screening_depth": "abstract and targeted full-text methods/evaluation sections",
+      "checked_on": "2026-09-27",
+      "canonical_url": "https://arxiv.org/abs/2503.12753"
+    },
+    {
+      "id": "P06",
+      "title": "OnSlicing: Online End-to-End Network Slicing with Reinforcement Learning",
+      "year": 2021,
+      "authors_bibtex": "Qiang Liu and Nakjung Choi and Tao Han",
+      "arxiv_version": "2111.01616v1",
+      "doi": "10.1145/3485983.3494850",
+      "publication_status": "Published, ACM CoNEXT 2021",
+      "task": "Cross-domain slice orchestration",
+      "method": "Constrained DRL; imitation; baseline switching",
+      "trust_focus": "Safety; fallback control",
+      "evaluation_setting": "Physical testbed and emulation",
+      "dataset_ids": [
+        "D06",
+        "D07"
+      ],
+      "inclusion_reason": "Cross-domain resource control with SLA-aware fallback.",
+      "evidence_locator": "Sections 6, 7.1 and 9",
+      "reviewer_caution": "Trace-derived workloads are transformed; they are not original operator action logs.",
+      "fulltext_url": "https://arxiv.org/pdf/2111.01616v1",
+      "decision": "include_primary",
+      "screening_depth": "abstract and targeted full-text methods/evaluation sections",
+      "checked_on": "2026-09-27",
+      "canonical_url": "https://doi.org/10.1145/3485983.3494850"
+    },
+    {
+      "id": "P07",
+      "title": "DeepCog: Optimizing Resource Provisioning in Network Slicing With AI-Based Capacity Forecasting",
+      "year": 2020,
+      "authors_bibtex": "Dario Bega and Marco Gramaglia and Marco Fiore and Albert Banchs and Xavier Costa-Perez",
+      "arxiv_version": null,
+      "doi": "10.1109/JSAC.2019.2959245",
+      "publication_status": "Published, IEEE Journal on Selected Areas in Communications",
+      "task": "Capacity provisioning",
+      "method": "Deep neural forecasting with cost-aware loss",
+      "trust_focus": "Service violations; operational cost",
+      "evaluation_setting": "Offline analysis of operational measurements",
+      "dataset_ids": [
+        "D08"
+      ],
+      "inclusion_reason": "Links forecasting to provisioning costs rather than accuracy alone.",
+      "evidence_locator": "Section V, data description and evaluation split",
+      "reviewer_caution": "Real measurements do not establish live deployment of the controller.",
+      "fulltext_url": "https://dspace.networks.imdea.org/bitstream/handle/20.500.12761/770/bega_jsac19.pdf?isAllowed=y&sequence=1",
+      "decision": "include_primary",
+      "screening_depth": "abstract and targeted full-text methods/evaluation sections",
+      "checked_on": "2026-09-27",
+      "canonical_url": "https://doi.org/10.1109/JSAC.2019.2959245"
+    },
+    {
+      "id": "P08",
+      "title": "Federated Learning for 5G Base Station Traffic Forecasting",
+      "year": 2023,
+      "authors_bibtex": "Vasileios Perifanis and Nikolaos Pavlidis and Remous-Aris Koutsiamanis and Pavlos S. Efraimidis",
+      "arxiv_version": "2211.15220",
+      "doi": "10.1016/j.comnet.2023.109950",
+      "publication_status": "Published, Computer Networks",
+      "task": "Base-station traffic forecasting",
+      "method": "Federated neural learning",
+      "trust_focus": "Data locality; non-IID learning; efficiency",
+      "evaluation_setting": "Offline LTE measurements; synthetic scale-up",
+      "dataset_ids": [
+        "D09"
+      ],
+      "inclusion_reason": "Distributed management analytics with released data and code.",
+      "evidence_locator": "Sections 3.2.1 and 4.1; author repository",
+      "reviewer_caution": "Despite the title, the measured data are LTE; federation alone proves no privacy bound.",
+      "fulltext_url": "https://arxiv.org/pdf/2211.15220",
+      "decision": "include_primary",
+      "screening_depth": "abstract and targeted full-text methods/evaluation sections",
+      "checked_on": "2026-09-27",
+      "canonical_url": "https://doi.org/10.1016/j.comnet.2023.109950"
+    },
+    {
+      "id": "P09",
+      "title": "Tubo: A Tailored ML Framework for Reliable Network Traffic Forecasting",
+      "year": 2026,
+      "authors_bibtex": "Zhihang Yuan and Leyang Xue and Waleed Ahsan and Mahesh K. Marina",
+      "arxiv_version": "2602.11759v1",
+      "doi": null,
+      "publication_status": "Preprint examined; author notes shorter ICDCS 2025 version",
+      "task": "Traffic engineering",
+      "method": "Forecast ensembles; MC dropout; calibration",
+      "trust_focus": "Uncertainty; burst robustness",
+      "evaluation_setting": "Offline demand matrices and downstream TE evaluation",
+      "dataset_ids": [
+        "D10",
+        "D11",
+        "D12"
+      ],
+      "inclusion_reason": "Explicit uncertainty and management-outcome evaluation.",
+      "evidence_locator": "Sections III-A, IV-D and V-A",
+      "reviewer_caution": "Granularity statements conflict; calibration text alternates between training, validation and test outcomes. Resolve before reproducing.",
+      "fulltext_url": "https://arxiv.org/html/2602.11759v1",
+      "decision": "include_primary",
+      "screening_depth": "abstract and targeted full-text methods/evaluation sections",
+      "checked_on": "2026-09-27",
+      "canonical_url": "https://arxiv.org/abs/2602.11759"
+    },
+    {
+      "id": "P10",
+      "title": "Physically Constrained Federated Additive Models for O-RAN SLA-Risk Prediction",
+      "year": 2026,
+      "authors_bibtex": "Aubida A. Al-Hameed and Mohammed M. H. Qazzaz and Maryam Hafeez and Syed A. Zaidi",
+      "arxiv_version": "2607.21665v1",
+      "doi": null,
+      "publication_status": "Preprint; peer review not verified",
+      "task": "Slice service assurance",
+      "method": "Federated monotone neural additive model",
+      "trust_focus": "Interpretability; physical consistency",
+      "evaluation_setting": "Offline ColO-RAN traces",
+      "dataset_ids": [
+        "D02"
+      ],
+      "inclusion_reason": "Interpretable risk prediction linked to a verified dataset.",
+      "evidence_locator": "Sections II-F and III-A–III-C",
+      "reviewer_caution": "Deployment architecture is distinct from evidence of live closed-loop deployment.",
+      "fulltext_url": "https://arxiv.org/html/2607.21665v1",
+      "decision": "include_primary",
+      "screening_depth": "abstract and targeted full-text methods/evaluation sections",
+      "checked_on": "2026-09-27",
+      "canonical_url": "https://arxiv.org/abs/2607.21665"
+    },
+    {
+      "id": "P11",
+      "title": "Z2-ACT: End-to-End Verifiable Agentic Intent Control for Open 6G RAN",
+      "year": 2026,
+      "authors_bibtex": "Sunder Ali Khowaja and Kapal Dev and George C. Alexandropoulos",
+      "arxiv_version": "2608.21049v1",
+      "doi": null,
+      "publication_status": "Preprint; peer review not verified",
+      "task": "Intent-based RAN control",
+      "method": "LLM intent translation and verification gates",
+      "trust_focus": "Auditability; safety; adversarial intents",
+      "evaluation_setting": "Trace replay plus separate non-real-time LLM path",
+      "dataset_ids": [
+        "D02"
+      ],
+      "inclusion_reason": "Emerging agentic assurance study using existing public measurements.",
+      "evidence_locator": "Section V, especially V-D",
+      "reviewer_caution": "Clarify apparently conflicting implementation statements about LLM use; replay does not establish causal closed-loop effects.",
+      "fulltext_url": "https://arxiv.org/html/2608.21049v1",
+      "decision": "include_primary",
+      "screening_depth": "abstract and targeted full-text methods/evaluation sections",
+      "checked_on": "2026-09-27",
+      "canonical_url": "https://arxiv.org/abs/2608.21049"
+    },
+    {
+      "id": "P12",
+      "title": "5G-NIDD: A Comprehensive Network Intrusion Detection Dataset Generated over 5G Wireless Network",
+      "year": 2022,
+      "authors_bibtex": "Sehan Samarakoon and Yushan Siriwardhana and Pawani Porambage and Madhusanka Liyanage and Sang-Yoon Chang and Jinoh Kim and Jonghyun Kim and Mika Ylianttila",
+      "arxiv_version": "2212.01298",
+      "doi": null,
+      "publication_status": "Author manuscript examined; related 2025 descriptor tracked separately as S03",
+      "task": "Network security monitoring",
+      "method": "Supervised ML baselines",
+      "trust_focus": "Security detection; reproducibility",
+      "evaluation_setting": "Functional 5G test-network measurements",
+      "dataset_ids": [
+        "D13"
+      ],
+      "inclusion_reason": "Telecom-specific dataset with ML intrusion-detection evaluation.",
+      "evidence_locator": "Dataset creation and evaluation sections; author release repository",
+      "reviewer_caution": "Attack labels do not supply corrective actions or service-recovery outcomes.",
+      "fulltext_url": "https://arxiv.org/pdf/2212.01298",
+      "decision": "include_primary",
+      "screening_depth": "abstract and targeted full-text methods/evaluation sections",
+      "checked_on": "2026-09-27",
+      "canonical_url": "https://arxiv.org/abs/2212.01298"
+    }
+  ],
+  "dataset_resources": [
+    {
+      "id": "D01",
+      "name": "TelecomTS",
+      "included_study_ids": [
+        "P01"
+      ],
+      "origin": "Lab 5G measurements plus controlled jamming and synthetic faults",
+      "contents": "18 KPI channels; anomaly types and intervals; contextual labels and Q&A",
+      "tasks": "Detection; diagnosis; forecasting; language grounding",
+      "access_url": "https://huggingface.co/datasets/AliMaatouk/TelecomTS",
+      "access_evidence": "Dataset card and viewer verified; bytes not downloaded",
+      "license_evidence": "MIT declared on dataset card",
+      "capability_inference": "Offline labels support calibration studies; separate physical and synthetic faults",
+      "limitation": "No verified remediation trajectories; synthetic class labels are not causal ground truth",
+      "evidence_locator": "P01 sections 3–4; dataset card",
+      "split_or_version_check": "One train split displayed; create leakage-safe splits by original run before windows.",
+      "source_url": "https://arxiv.org/html/2510.06063v1",
+      "checked_on": "2026-09-27",
+      "raw_data_downloaded": false
+    },
+    {
+      "id": "D02",
+      "name": "ColO-RAN Rome static-medium",
+      "included_study_ids": [
+        "P03",
+        "P10",
+        "P11"
+      ],
+      "origin": "SDR hardware-in-the-loop wireless emulation",
+      "contents": "Per-user/slice KPMs; scheduler and allocation configurations",
+      "tasks": "Slicing; assurance; policy-shift evaluation",
+      "access_url": "https://github.com/wineslab/colosseum-oran-coloran-dataset",
+      "access_evidence": "Public repository and experiment folders verified; bytes not downloaded",
+      "license_evidence": "GPL-3.0 at repository level; inspect file-specific terms before reuse",
+      "capability_inference": "Scheduler and base-station partitions support controlled generalization tests",
+      "limitation": "Static users; no demonstrated multi-operator deployment coverage",
+      "evidence_locator": "README Experiment setup and Training configurations",
+      "split_or_version_check": "Split by experiment/configuration; repeated windows are not independent networks.",
+      "source_url": "https://github.com/wineslab/colosseum-oran-coloran-dataset",
+      "checked_on": "2026-09-27",
+      "raw_data_downloaded": false
+    },
+    {
+      "id": "D03",
+      "name": "EXPLORA experiment artifacts",
+      "included_study_ids": [
+        "P02"
+      ],
+      "origin": "Colosseum O-RAN control experiments",
+      "contents": "Data and analysis scripts for DRL explanations and action steering",
+      "tasks": "Explainability; management-action analysis",
+      "access_url": "https://github.com/wineslab/explora",
+      "access_evidence": "Author repository data directory verified; scripts not run",
+      "license_evidence": "GPL-3.0 declared on repository",
+      "capability_inference": "Compare explanations with controller actions and KPIs",
+      "limitation": "No verified operator-study labels; not independent infrastructure from Colosseum",
+      "evidence_locator": "P02 sections 5–6; repository Structure",
+      "split_or_version_check": "Retain controller and experiment identifiers when comparing explanations.",
+      "source_url": "https://github.com/wineslab/explora",
+      "checked_on": "2026-09-27",
+      "raw_data_downloaded": false
+    },
+    {
+      "id": "D04",
+      "name": "RouteNet-Fermi experiment datasets",
+      "included_study_ids": [
+        "P04"
+      ],
+      "origin": "Simulation suites plus testbed and real-trace evaluations",
+      "contents": "Topology; routing; queue/traffic configurations; delay, jitter and loss targets",
+      "tasks": "Network modeling; topology and traffic generalization",
+      "access_url": "https://github.com/BNN-UPC/RouteNet-Fermi",
+      "access_evidence": "Official experiment/download instructions verified; archives not fetched",
+      "license_evidence": "Code license present; separate dataset terms not verified",
+      "capability_inference": "Designed configurations permit held-out topology and load tests",
+      "limitation": "Keep simulated performance labels separate from physical measurements",
+      "evidence_locator": "P04 evaluation; repository experiment directories",
+      "split_or_version_check": "Pin each experiment's dataset; do not substitute older RouteNet releases.",
+      "source_url": "https://github.com/BNN-UPC/RouteNet-Fermi",
+      "checked_on": "2026-09-27",
+      "raw_data_downloaded": false
+    },
+    {
+      "id": "D05",
+      "name": "Cloud VR gaming traffic used by SafeSlice",
+      "included_study_ids": [
+        "P05"
+      ],
+      "origin": "Measured cloud/local VR traffic; input to a slicing simulation",
+      "contents": "Traffic timing and sizes; measured application behavior",
+      "tasks": "Realistic workload generation for SLA tests",
+      "access_url": "https://www.kaggle.com/szhao2020/vr-gaming-network-traffic",
+      "access_evidence": "Original release URL traced through S01 reference 16; endpoint not verified",
+      "license_evidence": "Not verified for dataset; paper license does not establish data license",
+      "capability_inference": "Measured workload challenges a simulated controller",
+      "limitation": "Traffic traces alone do not contain SafeSlice actions or safety outcomes",
+      "evidence_locator": "P05 Table I and reference 12; S01 reference 16",
+      "split_or_version_check": "Preserve application/session grouping; document conversion to simulated traffic.",
+      "source_url": "https://arxiv.org/pdf/2109.10114",
+      "checked_on": "2026-09-27",
+      "raw_data_downloaded": false
+    },
+    {
+      "id": "D06",
+      "name": "OnSlicing generated testbed experience",
+      "included_study_ids": [
+        "P06"
+      ],
+      "origin": "Testbed/emulation with transformed external demand traces",
+      "contents": "State, action, reward and cost transitions described by study",
+      "tasks": "Cross-domain control; fallback and SLA analysis",
+      "access_url": null,
+      "access_evidence": "Experiment described; standalone transition-log release not located",
+      "license_evidence": "Not verified",
+      "capability_inference": "Study evaluates management actions and service constraints",
+      "limitation": "Cannot assume reusable transition logs are publicly downloadable",
+      "evidence_locator": "P06 sections 6 and 7.1",
+      "split_or_version_check": "Reproduction requires transformation and testbed configuration, not only source traffic.",
+      "source_url": "https://arxiv.org/pdf/2111.01616v1",
+      "checked_on": "2026-09-27",
+      "raw_data_downloaded": false
+    },
+    {
+      "id": "D07",
+      "name": "Telecom Italia Trentino activity traces",
+      "included_study_ids": [
+        "P06"
+      ],
+      "origin": "Aggregated operator activity measurements",
+      "contents": "Call, SMS and Internet activity in spatial cells and time bins",
+      "tasks": "Traffic workload inputs",
+      "access_url": "https://theodi.fbk.eu/openbigdata/",
+      "access_evidence": "Provider catalogue verified; original archive endpoint not tested",
+      "license_evidence": "ODbL 1.0 listed by provider",
+      "capability_inference": "Geographic/temporal heterogeneity supports workload variation",
+      "limitation": "Activity aggregates are not fault labels, exact base-station KPIs or action logs",
+      "evidence_locator": "P06 section 7.1; provider Telecommunications SMS Call Internet TN",
+      "split_or_version_check": "P06 scales demand and samples arrivals; preserve this derivation in comparisons.",
+      "source_url": "https://theodi.fbk.eu/openbigdata/",
+      "checked_on": "2026-09-27",
+      "raw_data_downloaded": false
+    },
+    {
+      "id": "D08",
+      "name": "DeepCog operator service-demand measurements",
+      "included_study_ids": [
+        "P07"
+      ],
+      "origin": "Operational mobile-network measurements",
+      "contents": "Service demand aggregated by antenna sector every five minutes",
+      "tasks": "Cost-aware capacity forecasting",
+      "access_url": null,
+      "access_evidence": "Paper describes data; public release not located",
+      "license_evidence": "Not verified; no open-data claim",
+      "capability_inference": "Supports demand-versus-provisioning cost analysis",
+      "limitation": "Access limits reproduction; real source data do not imply live autonomous actuation",
+      "evidence_locator": "P07 section V",
+      "split_or_version_check": "Reported temporal split: two months training, two weeks validation, two weeks testing.",
+      "source_url": "https://dspace.networks.imdea.org/bitstream/handle/20.500.12761/770/bega_jsac19.pdf?isAllowed=y&sequence=1",
+      "checked_on": "2026-09-27",
+      "raw_data_downloaded": false
+    },
+    {
+      "id": "D09",
+      "name": "Barcelona LTE PDCCH measurements",
+      "included_study_ids": [
+        "P08"
+      ],
+      "origin": "Measurements from three base stations",
+      "contents": "Eleven traffic/radio features aggregated every two minutes",
+      "tasks": "Federated forecasting and non-IID comparison",
+      "access_url": "https://github.com/vperifan/Federated-Time-Series-Forecasting/tree/main/dataset",
+      "access_evidence": "Author repository dataset directory verified; bytes not downloaded",
+      "license_evidence": "No explicit license verified in reviewed pages",
+      "capability_inference": "Natural site partitions support distributed learning studies",
+      "limitation": "LTE rather than 5G measurements; three measured clients do not establish large-scale federation",
+      "evidence_locator": "P08 section 4.1; author dataset directory",
+      "split_or_version_check": "Separate measured sites from synthetic scale-up clients; fit preprocessing on training only.",
+      "source_url": "https://arxiv.org/pdf/2211.15220",
+      "checked_on": "2026-09-27",
+      "raw_data_downloaded": false
+    },
+    {
+      "id": "D10",
+      "name": "Abilene demand matrices",
+      "included_study_ids": [
+        "P09"
+      ],
+      "origin": "Historical backbone demand matrices",
+      "contents": "Origin-destination demand series",
+      "tasks": "Forecast uncertainty and traffic engineering",
+      "access_url": "https://www.cs.utexas.edu/~yzhang/research/AbileneTM/",
+      "access_evidence": "Original-host index verified; exact P09 preprocessing not verified",
+      "license_evidence": "Not verified",
+      "capability_inference": "Temporal targets support forecast-error evaluation",
+      "limitation": "No incident root causes or operator remediation labels",
+      "evidence_locator": "P09 sections III-A and V-A; host index",
+      "split_or_version_check": "P09 has conflicting time-granularity statements; check exact version before comparison.",
+      "source_url": "https://www.cs.utexas.edu/~yzhang/research/AbileneTM/",
+      "checked_on": "2026-09-27",
+      "raw_data_downloaded": false
+    },
+    {
+      "id": "D11",
+      "name": "GEANT demand matrices",
+      "included_study_ids": [
+        "P09"
+      ],
+      "origin": "Historical backbone demand matrices",
+      "contents": "Origin-destination traffic demands",
+      "tasks": "Forecasting and traffic engineering",
+      "access_url": "http://sndlib.zib.de/home.action",
+      "access_evidence": "Repository route identified; HTTPS retrieval failed; exact P09 archive unresolved",
+      "license_evidence": "Not verified",
+      "capability_inference": "A second network can test transfer if preprocessing is aligned",
+      "limitation": "Not a 5G fault or action dataset",
+      "evidence_locator": "P09 V-A and reference 22",
+      "split_or_version_check": "Resolve granularity and units against original files; preserve train/test chronology.",
+      "source_url": "https://arxiv.org/html/2602.11759v1",
+      "checked_on": "2026-09-27",
+      "raw_data_downloaded": false
+    },
+    {
+      "id": "D12",
+      "name": "CERNET demand matrices",
+      "included_study_ids": [
+        "P09"
+      ],
+      "origin": "Demand-matrix measurements reported by study",
+      "contents": "Origin-destination demand series",
+      "tasks": "Forecasting and traffic engineering",
+      "access_url": null,
+      "access_evidence": "Usage verified in paper; exact download/version unresolved",
+      "license_evidence": "Not verified",
+      "capability_inference": "Additional topology for comparative forecasting",
+      "limitation": "Unresolved provenance prevents a reproducible download claim",
+      "evidence_locator": "P09 V-A",
+      "split_or_version_check": "Resolve original source and preprocessing before adopting as a benchmark.",
+      "source_url": "https://arxiv.org/html/2602.11759v1",
+      "checked_on": "2026-09-27",
+      "raw_data_downloaded": false
+    },
+    {
+      "id": "D13",
+      "name": "5G-NIDD",
+      "included_study_ids": [
+        "P12"
+      ],
+      "origin": "Functional 5G test-network traffic with scripted attacks",
+      "contents": "Labeled benign and attack traffic/flows",
+      "tasks": "Intrusion detection",
+      "access_url": "https://github.com/yushan1986/5g-nidd",
+      "access_evidence": "Author repository verified; public DOI endpoint failed in browser",
+      "license_evidence": "Dataset license not independently verified",
+      "capability_inference": "Attack labels support detection, calibration and specified robustness experiments",
+      "limitation": "No recovery-action outcomes; attack coverage is bounded",
+      "evidence_locator": "P12 dataset/evaluation; S03 descriptor and author README",
+      "split_or_version_check": "Audit identifiers, flows, capture sessions and temporal splits for leakage.",
+      "source_url": "https://github.com/yushan1986/5g-nidd",
+      "checked_on": "2026-09-27",
+      "raw_data_downloaded": false
+    }
+  ],
+  "other_screening_records": [
+    {
+      "id": "R01",
+      "title": "Explainable AI in 6G O-RAN: A Tutorial and Survey on Architecture, Use Cases, Challenges, and Future Research",
+      "decision": "background_survey",
+      "source_url": "https://arxiv.org/abs/2307.00319",
+      "reason": "Prior-survey comparator for O-RAN architecture and explanation; not primary dataset evidence."
+    },
+    {
+      "id": "R02",
+      "title": "A Survey on Explainable Artificial Intelligence for Internet Traffic Classification and Prediction, and Intrusion Detection",
+      "decision": "background_survey",
+      "source_url": "https://doi.org/10.1109/COMST.2024.3504955",
+      "reason": "Prior-survey comparator for traffic analysis and XAI; publisher abstract inspected."
+    },
+    {
+      "id": "R03",
+      "title": "A Comprehensive Survey on LLM-Based Network Management and Operations",
+      "decision": "background_survey",
+      "source_url": "https://doi.org/10.1002/nem.70029",
+      "reason": "Prior-survey comparator for LLM management; publisher text inspected."
+    },
+    {
+      "id": "R04",
+      "title": "Towards fully autonomous network management: A survey on LLM-based Multi-Agent Systems",
+      "decision": "background_survey",
+      "source_url": "https://doi.org/10.1016/j.icte.2026.07.003",
+      "reason": "Recent overlap comparator for agentic management; publisher abstract and methodology inspected."
+    },
+    {
+      "id": "S01",
+      "title": "Virtual Reality Gaming on the Cloud: A Reality Check",
+      "decision": "dataset_provenance",
+      "source_url": "https://arxiv.org/abs/2109.10114",
+      "reason": "P05 reference 12; inspected original PDF and reference 16 to locate VR data."
+    },
+    {
+      "id": "S02",
+      "title": "A multi-source dataset of urban life in the city of Milan and the Province of Trentino",
+      "decision": "dataset_provenance",
+      "source_url": "https://doi.org/10.1038/sdata.2015.55",
+      "reason": "Supports D07 provenance; checked institutional publication record and provider catalogue."
+    },
+    {
+      "id": "S03",
+      "title": "Descriptor: 5G Wireless Network Intrusion Detection Dataset (5G-NIDD)",
+      "decision": "dataset_provenance",
+      "source_url": "https://doi.org/10.1109/IEEEDATA.2025.3592888",
+      "reason": "2025 descriptor verified in author release README; same dataset family as P12, not an independent benchmark."
+    },
+    {
+      "id": "Q01",
+      "title": "Diagnosis Based on Genetic Fuzzy Algorithms for LTE Self-Healing",
+      "decision": "pending_primary_verification",
+      "source_url": "https://doi.org/10.1109/TVT.2015.2414296",
+      "reason": "Relevant classical computational-intelligence candidate; publisher retrieval failed; do not derive dataset claims yet."
+    },
+    {
+      "id": "Q02",
+      "title": "An empirical assessment of ML models for 5G network intrusion detection: A data leakage-free approach",
+      "decision": "pending_fulltext",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S2772671124001700",
+      "reason": "Relevant leakage-analysis candidate; full-text retrieval failed; retain for follow-up."
+    },
+    {
+      "id": "Q03",
+      "title": "A survey of the integration between machine learning and artificial intelligence techniques in software-defined networking",
+      "decision": "pending_date_verification",
+      "source_url": "https://doi.org/10.1016/j.neunet.2026.109339",
+      "reason": "Publisher listing gives January 2027 issue; online-first date before cutoff not established. Excluded from current synthesis."
+    },
+    {
+      "id": "X01",
+      "title": "Can a large language model be a gaslighter?",
+      "decision": "exclude_scope",
+      "source_url": "https://arxiv.org/abs/2410.09181",
+      "reason": "DeepCoG name collision; no telecom-management contribution."
+    },
+    {
+      "id": "X02",
+      "title": "Spatial–temporal uncertainty-aware graph networks for promoting accuracy and reliability of traffic forecasting",
+      "decision": "exclude_scope",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0957417423026453",
+      "reason": "Road traffic and PEMSD7-M; outside telecom scope."
+    }
+  ]
+}
+

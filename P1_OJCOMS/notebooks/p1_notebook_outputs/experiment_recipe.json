@@ -1,0 +1,330 @@
+{
+  "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+  "selection": {
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "files": [
+      {
+        "path": "rome_static_medium/sched0/tr0/exp1/bs1/slices_bs1/1010123456002_metrics.csv",
+        "size": 248373
+      },
+      {
+        "path": "rome_static_medium/sched0/tr0/exp1/bs1/slices_bs1/1010123456003_metrics.csv",
+        "size": 258591
+      },
+      {
+        "path": "rome_static_medium/sched0/tr0/exp1/bs1/slices_bs1/1010123456004_metrics.csv",
+        "size": 240101
+      },
+      {
+        "path": "rome_static_medium/sched0/tr0/exp2/bs1/slices_bs1/1010123456002_metrics.csv",
+        "size": 254589
+      },
+      {
+        "path": "rome_static_medium/sched0/tr0/exp2/bs1/slices_bs1/1010123456003_metrics.csv",
+        "size": 259350
+      },
+      {
+        "path": "rome_static_medium/sched0/tr0/exp2/bs1/slices_bs1/1010123456004_metrics.csv",
+        "size": 246989
+      },
+      {
+        "path": "rome_static_medium/sched0/tr0/exp3/bs1/slices_bs1/1010123456002_metrics.csv",
+        "size": 251154
+      },
+      {
+        "path": "rome_static_medium/sched0/tr0/exp3/bs1/slices_bs1/1010123456003_metrics.csv",
+        "size": 272260
+      },
+      {
+        "path": "rome_static_medium/sched0/tr0/exp3/bs1/slices_bs1/1010123456004_metrics.csv",
+        "size": 240702
+      },
+      {
+        "path": "rome_static_medium/sched0/tr9/exp1/bs1/slices_bs1/1010123456002_metrics.csv",
+        "size": 245168
+      },
+      {
+        "path": "rome_static_medium/sched0/tr9/exp1/bs1/slices_bs1/1010123456003_metrics.csv",
+        "size": 260704
+      },
+      {
+        "path": "rome_static_medium/sched0/tr9/exp1/bs1/slices_bs1/1010123456004_metrics.csv",
+        "size": 238951
+      },
+      {
+        "path": "rome_static_medium/sched0/tr9/exp2/bs1/slices_bs1/1010123456002_metrics.csv",
+        "size": 246374
+      },
+      {
+        "path": "rome_static_medium/sched0/tr9/exp2/bs1/slices_bs1/1010123456003_metrics.csv",
+        "size": 259721
+      },
+      {
+        "path": "rome_static_medium/sched0/tr9/exp2/bs1/slices_bs1/1010123456004_metrics.csv",
+        "size": 242066
+      },
+      {
+        "path": "rome_static_medium/sched0/tr9/exp3/bs1/slices_bs1/1010123456002_metrics.csv",
+        "size": 245148
+      },
+      {
+        "path": "rome_static_medium/sched0/tr9/exp3/bs1/slices_bs1/1010123456003_metrics.csv",
+        "size": 260856
+      },
+      {
+        "path": "rome_static_medium/sched0/tr9/exp3/bs1/slices_bs1/1010123456004_metrics.csv",
+        "size": 239917
+      },
+      {
+        "path": "rome_static_medium/sched0/tr18/exp1/bs1/slices_bs1/1010123456002_metrics.csv",
+        "size": 244220
+      },
+      {
+        "path": "rome_static_medium/sched0/tr18/exp1/bs1/slices_bs1/1010123456003_metrics.csv",
+        "size": 261763
+      },
+      {
+        "path": "rome_static_medium/sched0/tr18/exp1/bs1/slices_bs1/1010123456004_metrics.csv",
+        "size": 238410
+      },
+      {
+        "path": "rome_static_medium/sched0/tr18/exp2/bs1/slices_bs1/1010123456002_metrics.csv",
+        "size": 248581
+      },
+      {
+        "path": "rome_static_medium/sched0/tr18/exp2/bs1/slices_bs1/1010123456003_metrics.csv",
+        "size": 261675
+      },
+      {
+        "path": "rome_static_medium/sched0/tr18/exp2/bs1/slices_bs1/1010123456004_metrics.csv",
+        "size": 243557
+      },
+      {
+        "path": "rome_static_medium/sched0/tr18/exp3/bs1/slices_bs1/1010123456002_metrics.csv",
+        "size": 246926
+      },
+      {
+        "path": "rome_static_medium/sched0/tr18/exp3/bs1/slices_bs1/1010123456003_metrics.csv",
+        "size": 260542
+      },
+      {
+        "path": "rome_static_medium/sched0/tr18/exp3/bs1/slices_bs1/1010123456004_metrics.csv",
+        "size": 240726
+      },
+      {
+        "path": "rome_static_medium/sched1/tr0/exp1/bs1/slices_bs1/1010123456002_metrics.csv",
+        "size": 250121
+      },
+      {
+        "path": "rome_static_medium/sched1/tr0/exp1/bs1/slices_bs1/1010123456003_metrics.csv",
+        "size": 264170
+      },
+      {
+        "path": "rome_static_medium/sched1/tr0/exp1/bs1/slices_bs1/1010123456004_metrics.csv",
+        "size": 248194
+      },
+      {
+        "path": "rome_static_medium/sched1/tr0/exp2/bs1/slices_bs1/1010123456002_metrics.csv",
+        "size": 84361
+      },
+      {
+        "path": "rome_static_medium/sched1/tr0/exp2/bs1/slices_bs1/1010123456003_metrics.csv",
+        "size": 91077
+      },
+      {
+        "path": "rome_static_medium/sched1/tr0/exp2/bs1/slices_bs1/1010123456004_metrics.csv",
+        "size": 84432
+      },
+      {
+        "path": "rome_static_medium/sched1/tr0/exp3/bs1/slices_bs1/1010123456002_metrics.csv",
+        "size": 85931
+      },
+      {
+        "path": "rome_static_medium/sched1/tr0/exp3/bs1/slices_bs1/1010123456003_metrics.csv",
+        "size": 81200
+      },
+      {
+        "path": "rome_static_medium/sched1/tr0/exp3/bs1/slices_bs1/1010123456004_metrics.csv",
+        "size": 84409
+      },
+      {
+        "path": "rome_static_medium/sched1/tr9/exp1/bs1/slices_bs1/1010123456002_metrics.csv",
+        "size": 249623
+      },
+      {
+        "path": "rome_static_medium/sched1/tr9/exp1/bs1/slices_bs1/1010123456003_metrics.csv",
+        "size": 273883
+      },
+      {
+        "path": "rome_static_medium/sched1/tr9/exp1/bs1/slices_bs1/1010123456004_metrics.csv",
+        "size": 242308
+      },
+      {
+        "path": "rome_static_medium/sched1/tr9/exp2/bs1/slices_bs1/1010123456002_metrics.csv",
+        "size": 252033
+      },
+      {
+        "path": "rome_static_medium/sched1/tr9/exp2/bs1/slices_bs1/1010123456003_metrics.csv",
+        "size": 269888
+      },
+      {
+        "path": "rome_static_medium/sched1/tr9/exp2/bs1/slices_bs1/1010123456004_metrics.csv",
+        "size": 248018
+      },
+      {
+        "path": "rome_static_medium/sched1/tr9/exp3/bs1/slices_bs1/1010123456002_metrics.csv",
+        "size": 250761
+      },
+      {
+        "path": "rome_static_medium/sched1/tr9/exp3/bs1/slices_bs1/1010123456003_metrics.csv",
+        "size": 266371
+      },
+      {
+        "path": "rome_static_medium/sched1/tr9/exp3/bs1/slices_bs1/1010123456004_metrics.csv",
+        "size": 248240
+      },
+      {
+        "path": "rome_static_medium/sched1/tr18/exp1/bs1/slices_bs1/1010123456002_metrics.csv",
+        "size": 252923
+      },
+      {
+        "path": "rome_static_medium/sched1/tr18/exp1/bs1/slices_bs1/1010123456003_metrics.csv",
+        "size": 265035
+      },
+      {
+        "path": "rome_static_medium/sched1/tr18/exp1/bs1/slices_bs1/1010123456004_metrics.csv",
+        "size": 246434
+      },
+      {
+        "path": "rome_static_medium/sched1/tr18/exp2/bs1/slices_bs1/1010123456002_metrics.csv",
+        "size": 85618
+      },
+      {
+        "path": "rome_static_medium/sched1/tr18/exp2/bs1/slices_bs1/1010123456003_metrics.csv",
+        "size": 88394
+      },
+      {
+        "path": "rome_static_medium/sched1/tr18/exp2/bs1/slices_bs1/1010123456004_metrics.csv",
+        "size": 84580
+      },
+      {
+        "path": "rome_static_medium/sched1/tr18/exp3/bs1/slices_bs1/1010123456002_metrics.csv",
+        "size": 251066
+      },
+      {
+        "path": "rome_static_medium/sched1/tr18/exp3/bs1/slices_bs1/1010123456003_metrics.csv",
+        "size": 261438
+      },
+      {
+        "path": "rome_static_medium/sched1/tr18/exp3/bs1/slices_bs1/1010123456004_metrics.csv",
+        "size": 245332
+      },
+      {
+        "path": "rome_static_medium/sched2/tr0/exp3/bs1/slices_bs1/1010123456002_metrics.csv",
+        "size": 250708
+      },
+      {
+        "path": "rome_static_medium/sched2/tr0/exp3/bs1/slices_bs1/1010123456003_metrics.csv",
+        "size": 269937
+      },
+      {
+        "path": "rome_static_medium/sched2/tr0/exp3/bs1/slices_bs1/1010123456004_metrics.csv",
+        "size": 249191
+      },
+      {
+        "path": "rome_static_medium/sched2/tr9/exp3/bs1/slices_bs1/1010123456002_metrics.csv",
+        "size": 250104
+      },
+      {
+        "path": "rome_static_medium/sched2/tr9/exp3/bs1/slices_bs1/1010123456003_metrics.csv",
+        "size": 278539
+      },
+      {
+        "path": "rome_static_medium/sched2/tr9/exp3/bs1/slices_bs1/1010123456004_metrics.csv",
+        "size": 245486
+      },
+      {
+        "path": "rome_static_medium/sched2/tr18/exp3/bs1/slices_bs1/1010123456002_metrics.csv",
+        "size": 252085
+      },
+      {
+        "path": "rome_static_medium/sched2/tr18/exp3/bs1/slices_bs1/1010123456003_metrics.csv",
+        "size": 261974
+      },
+      {
+        "path": "rome_static_medium/sched2/tr18/exp3/bs1/slices_bs1/1010123456004_metrics.csv",
+        "size": 246005
+      }
+    ]
+  },
+  "versions": {
+    "numpy": "2.3.3",
+    "pandas": "2.3.2",
+    "matplotlib": "3.10.6",
+    "seaborn": "0.13.2",
+    "scikit-learn": "1.7.2",
+    "torch": "2.12.1+cpu",
+    "requests": "2.34.2"
+  },
+  "python": "3.13.5",
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "epochs": 12,
+  "window": 12,
+  "stride": 3,
+  "features": [
+    "tx_brate downlink [Mbps]",
+    "dl_cqi",
+    "dl_mcs",
+    "dl_buffer [bytes]",
+    "sum_requested_prbs",
+    "sum_granted_prbs"
+  ],
+  "target": "tx_brate downlink [Mbps]",
+  "target_mean_train": 0.38575688004493713,
+  "target_std_train": 0.5777859091758728,
+  "imputer_statistics": [
+    0.1165039986371994,
+    7.263092517852783,
+    9.670692443847656,
+    5.0,
+    116.25,
+    186.75
+  ],
+  "scaler_mean": [
+    0.3838099946804767,
+    7.324133712314129,
+    9.706688185052132,
+    55807.42832928147,
+    312.69475958941433,
+    445.84415856293896
+  ],
+  "scaler_scale": [
+    0.573982340468197,
+    0.5000230614348501,
+    3.6913828977712417,
+    84386.63927783107,
+    530.4703307520128,
+    592.9961131867285
+  ],
+  "split_counts": {
+    "train": 3085,
+    "test": 2725,
+    "validation": 2385,
+    "scheduler_shift": 1543
+  },
+  "model_selection": "validation mean MAE over available seeds",
+  "selected_model": "Persistence",
+  "limitations": [
+    "one base station",
+    "few runs",
+    "dependent windows",
+    "fixed small tuning budget",
+    "validation reused for residual intervals",
+    "temporal GCN not network GNN",
+    "no control outcomes"
+  ]
+}

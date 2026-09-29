@@ -1,0 +1,15 @@
+{
+  "study_records": 55,
+  "unique_ids": 55,
+  "unique_source_urls": 55,
+  "screening_depth": {
+    "Inherited targeted full-text extraction": 12,
+    "Primary abstract / available text screened": 41,
+    "Bibliographic and topical screening; abstract extraction pending": 2
+  },
+  "executed_code_cells": 9,
+  "execution_errors": 0,
+  "png_figures": 6,
+  "visual_qa": "Six-figure contact sheet inspected; no clipping observed",
+  "date": "2026-09-28"
+}

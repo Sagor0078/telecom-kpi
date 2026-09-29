@@ -1,0 +1,530 @@
+[
+  {
+    "path": "rome_static_medium/sched0/tr0/exp1/bs1/slices_bs1/1010123456002_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr0/exp1/bs1/slices_bs1/1010123456002_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 248373,
+    "sha256": "fc35e1fb612fbf1361a76e4c4c1e4d43414da878de9568741e442494ef5606ab",
+    "checked_utc": "2026-09-28T01:47:14.918624+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched0/tr0/exp1/bs1/slices_bs1/1010123456003_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr0/exp1/bs1/slices_bs1/1010123456003_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 258591,
+    "sha256": "94012a21b2fd009fedeca4607cfbe33d047ed498091febed54c86ac8cad8ef19",
+    "checked_utc": "2026-09-28T01:47:14.919183+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched0/tr0/exp1/bs1/slices_bs1/1010123456004_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr0/exp1/bs1/slices_bs1/1010123456004_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 240101,
+    "sha256": "cc6c6cd8005e9d85998f5ae37e672d3536b29f8ef57b384004b3fe14d8483a18",
+    "checked_utc": "2026-09-28T01:47:14.919554+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched0/tr0/exp2/bs1/slices_bs1/1010123456002_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr0/exp2/bs1/slices_bs1/1010123456002_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 254589,
+    "sha256": "a3769e363b7715a4e86c432edf4514e44851fb7164e54e2ef4d81a23b93ca576",
+    "checked_utc": "2026-09-28T01:47:14.920065+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched0/tr0/exp2/bs1/slices_bs1/1010123456003_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr0/exp2/bs1/slices_bs1/1010123456003_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 259350,
+    "sha256": "c5476fc52391c7ae297f4a00e71fb78d718e82892106b609121bf581bb7ecfdd",
+    "checked_utc": "2026-09-28T01:47:14.925976+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched0/tr0/exp2/bs1/slices_bs1/1010123456004_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr0/exp2/bs1/slices_bs1/1010123456004_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 246989,
+    "sha256": "1322e0f7d9f38b706a889953360adf9a81a1dacd2679ce0fec65278c2f346127",
+    "checked_utc": "2026-09-28T01:47:14.926835+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched0/tr0/exp3/bs1/slices_bs1/1010123456002_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr0/exp3/bs1/slices_bs1/1010123456002_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 251154,
+    "sha256": "f1b726dff9289b5a220a25a3d80b7c2f23f00f3cd27db929d84927ee2b355da3",
+    "checked_utc": "2026-09-28T01:47:14.925774+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched0/tr0/exp3/bs1/slices_bs1/1010123456003_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr0/exp3/bs1/slices_bs1/1010123456003_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 272260,
+    "sha256": "209ec4a0ff7749fd45867d5cae4aa602ad0deb48bdc4e5da5b44152a111419d9",
+    "checked_utc": "2026-09-28T01:47:14.927261+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched0/tr0/exp3/bs1/slices_bs1/1010123456004_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr0/exp3/bs1/slices_bs1/1010123456004_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 240702,
+    "sha256": "d99f0196d416d849acca9128fa5c80bbbcb3aa68df6c6757b0e5476a4e9b6778",
+    "checked_utc": "2026-09-28T01:47:14.935868+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched0/tr9/exp1/bs1/slices_bs1/1010123456002_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr9/exp1/bs1/slices_bs1/1010123456002_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 245168,
+    "sha256": "9a6fe3f7884cbce8510eab43d616f4073380f00571523245c5be44cde64a8f58",
+    "checked_utc": "2026-09-28T01:47:14.933926+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched0/tr9/exp1/bs1/slices_bs1/1010123456003_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr9/exp1/bs1/slices_bs1/1010123456003_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 260704,
+    "sha256": "0faabc5ab7c7c10de33375e86ead5e98489d8dfc720fc10f2739f17654e7a9b2",
+    "checked_utc": "2026-09-28T01:47:14.934267+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched0/tr9/exp1/bs1/slices_bs1/1010123456004_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr9/exp1/bs1/slices_bs1/1010123456004_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 238951,
+    "sha256": "87e3efa289eb8dabe0a1130599fcf10fc95533275eea29321c6cf7a9030492ca",
+    "checked_utc": "2026-09-28T01:47:14.934686+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched0/tr9/exp2/bs1/slices_bs1/1010123456002_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr9/exp2/bs1/slices_bs1/1010123456002_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 246374,
+    "sha256": "fd7ba98a38b4f6b8ac8bf06b12acf0746b245fbde1ea53961f9b4d711094aaea",
+    "checked_utc": "2026-09-28T01:47:14.940419+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched0/tr9/exp2/bs1/slices_bs1/1010123456003_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr9/exp2/bs1/slices_bs1/1010123456003_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 259721,
+    "sha256": "ca9e447acd0990ab00ad0c5d8bbb3d485e104c76df2f85d016b34fe0c3fc70cd",
+    "checked_utc": "2026-09-28T01:47:14.939063+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched0/tr9/exp2/bs1/slices_bs1/1010123456004_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr9/exp2/bs1/slices_bs1/1010123456004_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 242066,
+    "sha256": "1b81cf4721e2cf3317ab610dc9fbda3a9a606e05a449bdf1727e77d23709af17",
+    "checked_utc": "2026-09-28T01:47:14.940722+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched0/tr9/exp3/bs1/slices_bs1/1010123456002_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr9/exp3/bs1/slices_bs1/1010123456002_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 245148,
+    "sha256": "5e7212c5cc5dc2f7256f6ada3305c57f2b8d9bb6ed2d90965cfde5403e58bb3b",
+    "checked_utc": "2026-09-28T01:47:14.941113+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched0/tr9/exp3/bs1/slices_bs1/1010123456003_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr9/exp3/bs1/slices_bs1/1010123456003_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 260856,
+    "sha256": "2570c4f0a2be8e972dd523a93df7ab52233bcd13686ed98c9b667fe6df538110",
+    "checked_utc": "2026-09-28T01:47:14.942315+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched0/tr9/exp3/bs1/slices_bs1/1010123456004_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr9/exp3/bs1/slices_bs1/1010123456004_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 239917,
+    "sha256": "6c55d831e3e80e558caa05cfe331b3da96ea5c2edc009364a5c89939a4b626b6",
+    "checked_utc": "2026-09-28T01:47:14.948672+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched0/tr18/exp1/bs1/slices_bs1/1010123456002_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr18/exp1/bs1/slices_bs1/1010123456002_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 244220,
+    "sha256": "250f9e3861f7f99b7ee2f14b2d2dd4ad7caaf0deded126660e38857a8b2a41ea",
+    "checked_utc": "2026-09-28T01:47:14.944949+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched0/tr18/exp1/bs1/slices_bs1/1010123456003_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr18/exp1/bs1/slices_bs1/1010123456003_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 261763,
+    "sha256": "25e94996deedc3608209491a17145b39e450135be81b68c71b2ecd48bfd0caa3",
+    "checked_utc": "2026-09-28T01:47:14.949058+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched0/tr18/exp1/bs1/slices_bs1/1010123456004_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr18/exp1/bs1/slices_bs1/1010123456004_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 238410,
+    "sha256": "86feda799daa5ddf20b238429e7638dbaa871e956ebcbc335c74d512c49a0a25",
+    "checked_utc": "2026-09-28T01:47:14.950054+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched0/tr18/exp2/bs1/slices_bs1/1010123456002_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr18/exp2/bs1/slices_bs1/1010123456002_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 248581,
+    "sha256": "17c0e8e9b8e70687c3be311a35b615a1377d388a735e01247cc484ac39f37e25",
+    "checked_utc": "2026-09-28T01:47:14.950698+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched0/tr18/exp2/bs1/slices_bs1/1010123456003_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr18/exp2/bs1/slices_bs1/1010123456003_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 261675,
+    "sha256": "f70ee0218fa89e74c42288f8886a083698b1026e8f45f220d1a6d4809edd7b71",
+    "checked_utc": "2026-09-28T01:47:14.954710+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched0/tr18/exp2/bs1/slices_bs1/1010123456004_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr18/exp2/bs1/slices_bs1/1010123456004_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 243557,
+    "sha256": "63821ef7902bfe9e98a717ec9a289f9ac15e7a26907ee4b47d805f9f64349354",
+    "checked_utc": "2026-09-28T01:47:14.955163+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched0/tr18/exp3/bs1/slices_bs1/1010123456002_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr18/exp3/bs1/slices_bs1/1010123456002_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 246926,
+    "sha256": "1433a2588871b71c6eb499636dd12c825510d2b2b62bb0902307b0a496407e66",
+    "checked_utc": "2026-09-28T01:47:14.956297+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched0/tr18/exp3/bs1/slices_bs1/1010123456003_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr18/exp3/bs1/slices_bs1/1010123456003_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 260542,
+    "sha256": "08d1d23589bd8e5a951937ac59575f2fc9eac473bd4fdfe5a339be31638707ee",
+    "checked_utc": "2026-09-28T01:47:14.955452+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched0/tr18/exp3/bs1/slices_bs1/1010123456004_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr18/exp3/bs1/slices_bs1/1010123456004_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 240726,
+    "sha256": "1e51a7facc295923a4e2752d51828de9d8e66c0f0d49e907f4928a34022675a9",
+    "checked_utc": "2026-09-28T01:47:14.959858+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched1/tr0/exp1/bs1/slices_bs1/1010123456002_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched1/tr0/exp1/bs1/slices_bs1/1010123456002_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 250121,
+    "sha256": "808bce2ef78b6e18ee492b552ea36b8edd9397dc76ca367791aaa66bfa58bbb3",
+    "checked_utc": "2026-09-28T01:47:14.959601+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched1/tr0/exp1/bs1/slices_bs1/1010123456003_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched1/tr0/exp1/bs1/slices_bs1/1010123456003_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 264170,
+    "sha256": "85d7f4bfd94a4640efcfe64c09d4e752ced3dd37cfd0d00885fa1a5800b70014",
+    "checked_utc": "2026-09-28T01:47:14.960099+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched1/tr0/exp1/bs1/slices_bs1/1010123456004_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched1/tr0/exp1/bs1/slices_bs1/1010123456004_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 248194,
+    "sha256": "46b2623c78f4394b503c08fb8cb023d5060c334fb049dc75d237e26f0f335471",
+    "checked_utc": "2026-09-28T01:47:14.962183+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched1/tr0/exp2/bs1/slices_bs1/1010123456002_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched1/tr0/exp2/bs1/slices_bs1/1010123456002_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 84361,
+    "sha256": "7f716e3a32e3752cc18c10560ad25b4250b9317fef0897848aedc7cac2bdf1bb",
+    "checked_utc": "2026-09-28T01:47:14.964064+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched1/tr0/exp2/bs1/slices_bs1/1010123456003_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched1/tr0/exp2/bs1/slices_bs1/1010123456003_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 91077,
+    "sha256": "8b2e8abdb9a199a631483de3a01e8aa8c689bd4eb3ae66e34eb3d6ffcff3ef08",
+    "checked_utc": "2026-09-28T01:47:14.963098+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched1/tr0/exp2/bs1/slices_bs1/1010123456004_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched1/tr0/exp2/bs1/slices_bs1/1010123456004_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 84432,
+    "sha256": "6cad0554ac280b73099020bb155d994bd25cc4a014d9321835854751d9186ed1",
+    "checked_utc": "2026-09-28T01:47:14.962655+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched1/tr0/exp3/bs1/slices_bs1/1010123456002_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched1/tr0/exp3/bs1/slices_bs1/1010123456002_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 85931,
+    "sha256": "7f568ba6a4147e96ca6dd91d97b3d7eccda2184fc20a6de7ced093206ade65b8",
+    "checked_utc": "2026-09-28T01:47:14.966155+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched1/tr0/exp3/bs1/slices_bs1/1010123456003_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched1/tr0/exp3/bs1/slices_bs1/1010123456003_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 81200,
+    "sha256": "e96a52f022a6d2d79e15e1f5ce7e93f6c72dd1dbe14c42a62c163289a92a0870",
+    "checked_utc": "2026-09-28T01:47:14.964608+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched1/tr0/exp3/bs1/slices_bs1/1010123456004_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched1/tr0/exp3/bs1/slices_bs1/1010123456004_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 84409,
+    "sha256": "886f3f783f1eed2aea7056683fee86a969ba2ed421281c24e99c04c9c34f2ad5",
+    "checked_utc": "2026-09-28T01:47:14.966516+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched1/tr9/exp1/bs1/slices_bs1/1010123456002_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched1/tr9/exp1/bs1/slices_bs1/1010123456002_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 249623,
+    "sha256": "e87def333f01ef6d426d17983230cece3095eac5acfbf20faa6dd3a07651af71",
+    "checked_utc": "2026-09-28T01:47:14.969551+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched1/tr9/exp1/bs1/slices_bs1/1010123456003_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched1/tr9/exp1/bs1/slices_bs1/1010123456003_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 273883,
+    "sha256": "2446b2f3c737b420dfb30315522c761021f21732ed15c9bca7deeddcbd9d99a1",
+    "checked_utc": "2026-09-28T01:47:14.970017+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched1/tr9/exp1/bs1/slices_bs1/1010123456004_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched1/tr9/exp1/bs1/slices_bs1/1010123456004_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 242308,
+    "sha256": "7c8018135fafcc790118d7f30863e8857f75e317f032e255a29ee6b2c07f679e",
+    "checked_utc": "2026-09-28T01:47:14.972127+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched1/tr9/exp2/bs1/slices_bs1/1010123456002_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched1/tr9/exp2/bs1/slices_bs1/1010123456002_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 252033,
+    "sha256": "b1e3bcb9d016ceb309115cc5aa57080f74cfa88e1f13c4fae34a867081a59dc6",
+    "checked_utc": "2026-09-28T01:47:14.971754+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched1/tr9/exp2/bs1/slices_bs1/1010123456003_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched1/tr9/exp2/bs1/slices_bs1/1010123456003_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 269888,
+    "sha256": "d8c910f1c0094a4ac9d69d6ea41b330875cade255c0e8639ca012345af278ffa",
+    "checked_utc": "2026-09-28T01:47:14.973322+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched1/tr9/exp2/bs1/slices_bs1/1010123456004_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched1/tr9/exp2/bs1/slices_bs1/1010123456004_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 248018,
+    "sha256": "743bf9bca8002d72cd0ff8ccd7d50293d8784c388f3df195514d13750abb9918",
+    "checked_utc": "2026-09-28T01:47:14.974792+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched1/tr9/exp3/bs1/slices_bs1/1010123456002_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched1/tr9/exp3/bs1/slices_bs1/1010123456002_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 250761,
+    "sha256": "bf49f4e09da6b2e2ae96ab3fb1b0b50bb132098c065a3dd91214e3a273c281b7",
+    "checked_utc": "2026-09-28T01:47:14.978017+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched1/tr9/exp3/bs1/slices_bs1/1010123456003_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched1/tr9/exp3/bs1/slices_bs1/1010123456003_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 266371,
+    "sha256": "d8ecd7cab8adcd495271a4c75b64ac49f7961d33de7205c287032354a197e785",
+    "checked_utc": "2026-09-28T01:47:14.978872+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched1/tr9/exp3/bs1/slices_bs1/1010123456004_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched1/tr9/exp3/bs1/slices_bs1/1010123456004_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 248240,
+    "sha256": "2aca31a5fc4b2aa8cee8b4cbae37f7f7ab7aa65eb8d18aa9ae574d93c155db9f",
+    "checked_utc": "2026-09-28T01:47:14.980340+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched1/tr18/exp1/bs1/slices_bs1/1010123456002_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched1/tr18/exp1/bs1/slices_bs1/1010123456002_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 252923,
+    "sha256": "bea4d2c9b3ababf105ade2fd91400cfc705c3a921d2155d71937d8a037d2d399",
+    "checked_utc": "2026-09-28T01:47:14.980132+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched1/tr18/exp1/bs1/slices_bs1/1010123456003_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched1/tr18/exp1/bs1/slices_bs1/1010123456003_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 265035,
+    "sha256": "0b814de4723b8ef2ce25e81f87033194be702a3e59bb6b5f1482b9fc6642e806",
+    "checked_utc": "2026-09-28T01:47:14.982485+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched1/tr18/exp1/bs1/slices_bs1/1010123456004_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched1/tr18/exp1/bs1/slices_bs1/1010123456004_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 246434,
+    "sha256": "4171bcb31ec94cd73a11944aeee2c52a59e24107961fd7ef68cc9d425f0bc6e8",
+    "checked_utc": "2026-09-28T01:47:14.984521+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched1/tr18/exp2/bs1/slices_bs1/1010123456002_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched1/tr18/exp2/bs1/slices_bs1/1010123456002_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 85618,
+    "sha256": "ef4dfaa8050fb727f0824b0d0b0388b9e32ffee07981949afe4cde36527cdd01",
+    "checked_utc": "2026-09-28T01:47:14.985421+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched1/tr18/exp2/bs1/slices_bs1/1010123456003_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched1/tr18/exp2/bs1/slices_bs1/1010123456003_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 88394,
+    "sha256": "b70a74fc2231111290107ae169af3c215b968a0a5d9fef16fea88eb67eba3870",
+    "checked_utc": "2026-09-28T01:47:14.983778+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched1/tr18/exp2/bs1/slices_bs1/1010123456004_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched1/tr18/exp2/bs1/slices_bs1/1010123456004_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 84580,
+    "sha256": "f94bcf789b3d68a04d8d5f225a32d2d4b6eadace6196b7eb2d63a79de26eeb28",
+    "checked_utc": "2026-09-28T01:47:14.984971+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched1/tr18/exp3/bs1/slices_bs1/1010123456002_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched1/tr18/exp3/bs1/slices_bs1/1010123456002_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 251066,
+    "sha256": "8916ab327861b82cc8946dcfec7088741e9183b3f175ff4354927acfa9ff8bcf",
+    "checked_utc": "2026-09-28T01:47:14.988126+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched1/tr18/exp3/bs1/slices_bs1/1010123456003_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched1/tr18/exp3/bs1/slices_bs1/1010123456003_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 261438,
+    "sha256": "759ea994496a81ae466f79ec4f3a3380b906b568d48012f6f91052789dd5d4f3",
+    "checked_utc": "2026-09-28T01:47:14.991959+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched1/tr18/exp3/bs1/slices_bs1/1010123456004_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched1/tr18/exp3/bs1/slices_bs1/1010123456004_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 245332,
+    "sha256": "7a0081105ab7a33a66041e82cabde9880ce32c9463544eb83efd8b2d40a23a84",
+    "checked_utc": "2026-09-28T01:47:14.993700+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched2/tr0/exp3/bs1/slices_bs1/1010123456002_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched2/tr0/exp3/bs1/slices_bs1/1010123456002_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 250708,
+    "sha256": "8301ba1c68efb5520e0473277ad3d71b0e853c2317e5450b7003af0c9d389cee",
+    "checked_utc": "2026-09-28T01:47:14.992833+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched2/tr0/exp3/bs1/slices_bs1/1010123456003_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched2/tr0/exp3/bs1/slices_bs1/1010123456003_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 269937,
+    "sha256": "927f42b73d35dc98c07493eb8a99c2be26373944f147d05c361289efe40bf0af",
+    "checked_utc": "2026-09-28T01:47:14.994068+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched2/tr0/exp3/bs1/slices_bs1/1010123456004_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched2/tr0/exp3/bs1/slices_bs1/1010123456004_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 249191,
+    "sha256": "5a0cb3eab828b23e55d923708ba7ce19f477eb432a4f62d57541a372ab6e25e9",
+    "checked_utc": "2026-09-28T01:47:14.996959+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched2/tr9/exp3/bs1/slices_bs1/1010123456002_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched2/tr9/exp3/bs1/slices_bs1/1010123456002_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 250104,
+    "sha256": "6660af6767c3b784dfd91a26eac1c18894621ab045a902703d898d4125579650",
+    "checked_utc": "2026-09-28T01:47:14.998882+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched2/tr9/exp3/bs1/slices_bs1/1010123456003_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched2/tr9/exp3/bs1/slices_bs1/1010123456003_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 278539,
+    "sha256": "b05761a30914e6cd9f4cee1901bdc56e943eaac8564bbe0057552dc166dfb40e",
+    "checked_utc": "2026-09-28T01:47:14.998532+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched2/tr9/exp3/bs1/slices_bs1/1010123456004_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched2/tr9/exp3/bs1/slices_bs1/1010123456004_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 245486,
+    "sha256": "e6e17b5f413aa475cfd05503163071558707b86f9688278feae6ef416ad9e73f",
+    "checked_utc": "2026-09-28T01:47:14.999486+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched2/tr18/exp3/bs1/slices_bs1/1010123456002_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched2/tr18/exp3/bs1/slices_bs1/1010123456002_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 252085,
+    "sha256": "44f06b5844e83ea90f0c8400a2dc2ebd0d2a9d17ee2e7712fac77d0860a9bcc6",
+    "checked_utc": "2026-09-28T01:47:15.000890+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched2/tr18/exp3/bs1/slices_bs1/1010123456003_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched2/tr18/exp3/bs1/slices_bs1/1010123456003_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 261974,
+    "sha256": "923d3e7dc95f8538ec02b65cfed725b691b8b4c29e702583a542a402199fd104",
+    "checked_utc": "2026-09-28T01:47:15.003678+00:00"
+  },
+  {
+    "path": "rome_static_medium/sched2/tr18/exp3/bs1/slices_bs1/1010123456004_metrics.csv",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched2/tr18/exp3/bs1/slices_bs1/1010123456004_metrics.csv",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 246005,
+    "sha256": "01fb406372cb045bad3b45217c98dae1c67c4c7e47e9b6d3681a36210e0b7576",
+    "checked_utc": "2026-09-28T01:47:15.004311+00:00"
+  },
+  {
+    "path": "README.md",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/README.md",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 5426,
+    "sha256": "ba900fe9042ca1851b671f5e05010de127ed05b65a10bddf67d630c2b168d6fe",
+    "checked_utc": "2026-09-28T01:47:15.001279+00:00"
+  },
+  {
+    "path": "LICENSE",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/LICENSE",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 35149,
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "checked_utc": "2026-09-28T01:47:15.004167+00:00"
+  },
+  {
+    "path": "CITATION.cff",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/CITATION.cff",
+    "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+    "bytes": 1186,
+    "sha256": "3e2346d3647441dea450a276c9468beee55cfb47bf70dc199e34c006db7072db",
+    "checked_utc": "2026-09-28T01:47:15.003194+00:00"
+  }
+]

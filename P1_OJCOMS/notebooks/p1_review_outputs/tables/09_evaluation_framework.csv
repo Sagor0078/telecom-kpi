@@ -1,0 +1,10 @@
+Dimension,Candidate measurements to extract,Required context,Interpretation boundary
+Predictive reliability,MAE/RMSE for regression; precision/recall/F1 or AUROC for suitable classification tasks,"Chronology, leakage, prevalence, calibration",Offline task accuracy alone does not establish autonomy
+Uncertainty,"Coverage, interval width, calibration error, selective risk",Independent calibration split; behavior under shift,Nominal coverage is not a universal deployment guarantee
+Robustness / transfer,"Performance change across topology, site, load, fault and attack conditions",Separate change types and evaluation units,Repeated windows are not independent networks
+Explainability,"Fidelity, stability, operator task accuracy and time","Distinguish model explanation, diagnostic correctness and human utility",Plausible explanation is not interventional causality
+Action safety,"Constraint-violation rate, outage duration, fallback / rollback outcomes","Closed-loop episodes, constraint definitions, uncertainty",A learned cost model alone is not a formal safety proof
+Privacy / security,Explicit attack success; formal privacy parameters where applicable,"Threat model, protected unit, attacker knowledge",Federation alone does not establish privacy
+Fairness,Group-wise service violations under comparable obligations,"Justified groups, denominators and service objectives",Unequal traffic scales alone do not establish unfairness
+Accountability / oversight,"Audit completeness, escalation, override and recovery records","Link intended, authorized and executed actions to outcomes",Intent verification is not proof of successful execution
+Operational practicality,"Inference latency, memory, compute, energy and signaling","Hardware, load, control interval and measurement protocol",Lab timing need not transfer to operational deployment
