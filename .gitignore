@@ -26,3 +26,6 @@ paper/Trustworthy_RCA_Framework_Paper.tex
 
 # LibreOffice lock files
 paper/.~lock.*#
+
+# Prediction exports (65-330 MB each); distributed separately, not in Git
+*.zip
