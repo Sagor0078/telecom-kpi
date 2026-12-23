@@ -123,4 +123,4 @@ Before writing, the export cell recomputes average precision from the exported f
 
 ## Citation
 
-If you use these notebooks, please cite the manuscript above. Full bibliographic details will be added here after publication.
+to be added...
