@@ -44,10 +44,24 @@ Additional runs added during peer review. Each runs from a copy of a main notebo
 | `valap-v2-suite/` | `valap-v2-suite.ipynb` | `notebook-htgl.ipynb` with checkpoints and early stopping chosen on validation average precision (`SELECT_METRIC='ap'`) instead of validation log-loss |
 | `valap-tgn-daily-memory/` | `valap-tgn-daily-memory.ipynb` | The daily-memory model with selection on validation average precision |
 | `valap-hgt-gru/` | `valap-gated-htg-gru.ipynb`, `valap-hgt-gru.ipynb` | The gated and HGT+GRU models with selection on validation average precision |
+| `relations-unseen-norm/` | `relations-unseen-norm.ipynb` | `notebook-htgl.ipynb` with relation-wise controls of the full heterogeneous model (no link–link edges; no station–site edges, weather features kept; five fixed-permutation realisations), and the unseen-site experiment repeated with normalisation fitted on the training links only (`<model>__trnorm`) |
 
-The revision notebooks are saved unexecuted; each folder's zip holds the outputs of its run. The one exception is `valap-hgt-gru/notebook-checkpoints-selected-on-valap-c9.ipynb`, the executed copy of the gated-model run. In `valap-hgt-gru/`, the zip `predictions-gated-hgt-gru-valap.zip` comes from that gated run. The HGT+GRU run with validation-AP selection has not been run.
+The revision notebooks are saved unexecuted; each folder's zip holds the outputs of its run. The one exception is `valap-hgt-gru/notebook-checkpoints-selected-on-valap-c9.ipynb`, the executed copy of the gated-model run. `valap-hgt-gru/` holds two zips: `predictions-gated-hgt-gru-valap.zip` from the gated run and `predictions-hgt-gru-valap.zip` from the HGT+GRU run.
 
 The HGT+GRU controls are split over two notebooks so that each fits in one Kaggle session. Each control has parameters matched to HGT+GRU (83,440) as closely as its design allows.
+
+### Leakage check and inference timing (`revision/checks/`)
+
+`leakage_inference.py` runs on a CPU, from the raw Region A tables. It executes the feature, graph and model cells of `notebooke-hgt-gru.ipynb`, which all notebooks share verbatim, so it tests the code that produced the results.
+
+- **Truncation check:** for each decision day *t*, every raw table is cut to the records dated on or before *t*, the arrays are rebuilt, and every input on days up to *t* is compared with the arrays built from the full archive. This covers each feature family, the 14-day sequence window, the graph snapshots and the normalised model input. A deliberately leaky control feature (next-day unavailable seconds) must be flagged.
+- **Inference timing:** forward pass, batch assembly, feature preparation and graph construction per daily snapshot for every model, plus gradient-boosting prediction.
+
+```bash
+python revision/checks/leakage_inference.py --data PATH/TO/RegionA --out checks_out --every 1
+```
+
+`--data` is the folder holding `rl-kpis.tsv` and the other Region A tables. With `--every 1` (all 708 decision days) the check takes about 1.5 hours on 12 cores and needs about 9 GB of memory. `--skip-timing` and `--skip-leakage` run one part only. The script needs the same Python packages as the notebooks.
 
 ## Running a notebook
 
